@@ -1,0 +1,186 @@
+{% extends "base.html" %}
+
+{% block title %}History - Agro-Logistics{% endblock %}
+
+{% block content %}
+<div class="history-section py-5">
+    <div class="container">
+        <div class="row justify-content-center mb-4">
+            <div class="col-lg-10">
+                <div class="page-header text-center animate-fadeInDown">
+                    <h2>
+                        <i class="las la-history"></i> Transportation History
+                    </h2>
+                    <p class="lead text-muted">
+                        View all your past searches and logistics activities
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <ul class="nav nav-tabs mb-3" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="logistics-tab" data-bs-toggle="tab" data-bs-target="#logistics" type="button" role="tab" aria-controls="logistics" aria-selected="true">Logistics Activities</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="predicted-tab" data-bs-toggle="tab" data-bs-target="#predicted" type="button" role="tab" aria-controls="predicted" aria-selected="false">Predicted Yields</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="logistics" role="tabpanel" aria-labelledby="logistics-tab">
+                        {% if history %}
+                        <div class="history-stats mb-4 animate-fadeInUp">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="stat-card card text-center">
+                                        <div class="card-body">
+                                            <i class="las la-search stat-icon text-primary"></i>
+                                            <h3>{{ history|length }}</h3>
+                                            <p class="mb-0">Total Searches</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="stat-card card text-center">
+                                        <div class="card-body">
+                                            <i class="las la-truck stat-icon text-success"></i>
+                                            <h3>{{ history|length }}</h3>
+                                            <p class="mb-0">Transports Planned</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="stat-card card text-center">
+                                        <div class="card-body">
+                                            <i class="las la-route stat-icon text-info"></i>
+                                                <h3>{% set total_km = namespace(value=0) %}
+                                                {% for item in history %}
+                                                    {% set total_km.value = total_km.value + (item.distance_km or 0) %}
+                                                {% endfor %}
+                                                {{ "%.1f"|format(total_km.value) }}
+                                            </h3>
+                                            <p class="mb-0">Total KM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="history-timeline">
+                            {% for item in history %}
+                            <div class="history-item card shadow-sm mb-3 animate-fadeInUp animation-delay-{{ loop.index % 3 }}">
+                                <div class="card-body">
+                                    <div class="row align-items-center">
+                                        <div class="col-md-2 text-center">
+                                            <div class="history-date">
+                                                <i class="las la-calendar text-primary"></i>
+                                                <div>
+                                                    <strong>{{ item.search_date.strftime('%b %d') }}</strong>
+                                                    <small class="d-block">{{ item.search_date.strftime('%Y') }}</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="col-md-10">
+                                            <div class="history-content">
+                                                <h5 class="mb-2">
+                                                    <i class="las la-leaf text-success"></i>
+                                                    {{ item.crop_type }} - {{ item.quantity }} tons
+                                                </h5>
+                                                
+                                                <div class="history-details">
+                                                    <div class="row g-3">
+                                                        <div class="col-md-6">
+                                                            <div class="detail-group">
+                                                                <i class="las la-map-marker"></i>
+                                                                <span><strong>From:</strong> {{ item.origin }}</span>
+                                                            </div>
+                                                            <div class="detail-group">
+                                                                <i class="las la-map-pin"></i>
+                                                                <span><strong>To:</strong> {{ item.destination }}</span>
+                                                            </div>
+                                                        </div>
+                                                        
+                                                        <div class="col-md-6">
+                                                            <div class="detail-group">
+                                                                <i class="las la-warehouse"></i>
+                                                                <span><strong>Storage:</strong> {{ item.storage_name }}</span>
+                                                            </div>
+                                                            <div class="detail-group">
+                                                                <i class="las la-truck"></i>
+                                                                <span><strong>Transporter:</strong> {{ item.transporter_name }}</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="history-metrics mt-3">
+                                                    <span class="badge bg-primary me-2">
+                                                        <i class="las la-route"></i> {{ item.distance_km or 'N/A' }} km
+                                                    </span>
+                                                    <span class="badge bg-success me-2">
+                                                        <i class="las la-rupee-sign"></i> ₹{{ item.estimated_cost or 'N/A' }}
+                                                    </span>
+                                                    <span class="badge bg-info">
+                                                        <i class="las la-clock"></i> {{ item.eta_hours or 'N/A' }} hrs
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        {% else %}
+                        <div class="empty-state text-center py-5 animate-fadeInUp">
+                            <img src="https://img.icons8.com/fluency/96/nothing-found.png" alt="No History" class="mb-4">
+                            <h4>No History Yet</h4>
+                            <p class="text-muted mb-4">Start searching for storage and transport options to build your history</p>
+                            <a href="{{ url_for('user.search') }}" class="btn btn-primary">
+                                <i class="las la-search"></i> Start Searching
+                            </a>
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="tab-pane fade" id="predicted" role="tabpanel" aria-labelledby="predicted-tab">
+                        {% if predicted_history and predicted_history|length > 0 %}
+                        <div class="predicted-section mt-2">
+                            {% for p in predicted_history %}
+                            <div class="card mb-2">
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-8">
+                                            <strong>{{ p.inputs.crop_type or p.inputs['crop_type'] }}</strong>
+                                            <div class="small text-muted">Created: {{ p.created_at.strftime('%b %d, %Y %H:%M') if p.created_at else '' }}</div>
+                                            <div class="mt-2">Estimated yield: <strong>{{ '%.3f'|format(p.predicted_yield_ton_per_acre) }} ton/acre</strong></div>
+                                        </div>
+                                        <div class="col-md-4 text-end">
+                                            <a href="#" class="btn btn-outline-secondary btn-sm">View</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                        {% else %}
+                        <div class="empty-state text-center py-5 animate-fadeInUp">
+                            <img src="https://img.icons8.com/fluency/96/nothing-found.png" alt="No Predictions" class="mb-4">
+                            <h4>No Predicted Yields</h4>
+                            <p class="text-muted mb-4">Use the Predict Yield page to generate estimates which will appear here.</p>
+                            <a href="{{ url_for('user.predict_yield') }}" class="btn btn-primary">
+                                <i class="las la-seedling"></i> Predict Yield
+                            </a>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

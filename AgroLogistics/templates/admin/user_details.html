@@ -1,0 +1,252 @@
+{% extends "base.html" %}
+
+{% block title %}User Details - Admin{% endblock %}
+
+{% block content %}
+<div class="user-details-section py-5">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12">
+                <a href="{{ url_for('admin.dashboard') }}" class="btn btn-outline-secondary mb-3">
+                    <i class="las la-arrow-left"></i> Back to Dashboard
+                </a>
+                
+                <div class="page-header animate-fadeInDown">
+                    <h2>
+                        <i class="las la-user"></i> User Details
+                    </h2>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <!-- User Info Card -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm animate-fadeInLeft">
+                    <div class="card-body text-center">
+                        <img src="https://img.icons8.com/fluency/96/user-male-circle.png" 
+                             alt="User" 
+                             class="mb-3">
+                        <h4>{{ user.name }}</h4>
+                        <p class="text-muted mb-3">{{ user.email }}</p>
+                        
+                        <div class="user-info-details text-start">
+                            <div class="info-item">
+                                <i class="las la-phone"></i>
+                                <strong>Phone:</strong> {{ user.phone }}
+                            </div>
+                            <div class="info-item">
+                                <i class="las la-calendar"></i>
+                                <strong>Joined:</strong> {{ user.created_at.strftime('%B %d, %Y') }}
+                            </div>
+                            <div class="info-item">
+                                <i class="las la-search"></i>
+                                <strong>Total Searches:</strong> {{ history|length }}
+                            </div>
+                            <div class="info-item">
+                                <i class="las la-seedling"></i>
+                                <strong>Predicted Yields:</strong> {{ predicted_history|length }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Activity History -->
+            <div class="col-md-8">
+                <div class="card shadow-sm animate-fadeInRight">
+                    <div class="card-header bg-white">
+                        <h5 class="mb-0">
+                            <i class="las la-history"></i> User Activity
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="nav nav-tabs mb-3" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="logistics-tab" data-bs-toggle="tab" data-bs-target="#logistics" type="button" role="tab" aria-controls="logistics" aria-selected="true">
+                                    <i class="las la-truck"></i> Logistics Activities ({{ history|length }})
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="yields-tab" data-bs-toggle="tab" data-bs-target="#yields" type="button" role="tab" aria-controls="yields" aria-selected="false">
+                                    <i class="las la-seedling"></i> Predicted Yields ({{ predicted_history|length }})
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="payments-tab" data-bs-toggle="tab" data-bs-target="#payments" type="button" role="tab" aria-controls="payments" aria-selected="false">
+                                    <i class="las la-receipt"></i> Payments ({{ invoices|length if invoices is defined else 0 }})
+                                </button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content">
+                            <!-- Logistics Activities Tab -->
+                            <div class="tab-pane fade show active" id="logistics" role="tabpanel" aria-labelledby="logistics-tab">
+                                {% if history %}
+                                <div class="activity-timeline">
+                                    {% for item in history %}
+                                    <div class="activity-item mb-4">
+                                        <div class="activity-date">
+                                            <i class="las la-calendar"></i>
+                                            {{ item.search_date.strftime('%B %d, %Y at %H:%M') }}
+                                        </div>
+                                        
+                                        <div class="activity-content card mt-2">
+                                            <div class="card-body">
+                                                <h6 class="mb-3">
+                                                    <i class="las la-leaf text-success"></i>
+                                                    {{ item.crop_type }} - {{ item.quantity }} tons
+                                                </h6>
+                                                
+                                                <div class="row g-2">
+                                                    <div class="col-md-6">
+                                                        <small class="text-muted d-block">
+                                                            <i class="las la-map-marker"></i> 
+                                                            <strong>Origin:</strong> {{ item.origin }}
+                                                        </small>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <small class="text-muted d-block">
+                                                            <i class="las la-map-pin"></i> 
+                                                            <strong>Destination:</strong> {{ item.destination }}
+                                                        </small>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <small class="text-muted d-block">
+                                                            <i class="las la-warehouse"></i> 
+                                                            <strong>Storage:</strong> {{ item.storage_name }}
+                                                        </small>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <small class="text-muted d-block">
+                                                            <i class="las la-truck"></i> 
+                                                            <strong>Transporter:</strong> {{ item.transporter_name }}
+                                                        </small>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="mt-3">
+                                                    <span class="badge bg-primary me-2">
+                                                        <i class="las la-route"></i> {{ item.distance_km }} km
+                                                    </span>
+                                                    <span class="badge bg-success me-2">
+                                                        <i class="las la-rupee-sign"></i> ₹{{ item.estimated_cost }}
+                                                    </span>
+                                                    <span class="badge bg-info">
+                                                        <i class="las la-clock"></i> {{ item.eta_hours }} hrs
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                                {% else %}
+                                <div class="text-center py-5">
+                                    <img src="https://img.icons8.com/fluency/96/nothing-found.png" alt="No Activity">
+                                    <h6 class="mt-3 text-muted">No logistics activity recorded for this user</h6>
+                                </div>
+                                {% endif %}
+                            </div>
+
+                            <!-- Predicted Yields Tab -->
+                            <div class="tab-pane fade" id="yields" role="tabpanel" aria-labelledby="yields-tab">
+                                {% if predicted_history %}
+                                <div class="predicted-yields-list">
+                                    {% for yield_item in predicted_history %}
+                                    <div class="yield-item mb-3">
+                                        <div class="yield-date">
+                                            <i class="las la-calendar"></i>
+                                            {{ yield_item.created_at.strftime('%B %d, %Y at %H:%M') }}
+                                        </div>
+                                        
+                                        <div class="yield-content card mt-2">
+                                            <div class="card-body">
+                                                <div class="row align-items-center">
+                                                    <div class="col-md-8">
+                                                        <h6 class="mb-2">
+                                                            <i class="las la-seedling text-success"></i>
+                                                            {{ yield_item.inputs.crop_type or yield_item.inputs['crop_type'] }}
+                                                        </h6>
+                                                        <div class="yield-details">
+                                                            <div class="row g-2">
+                                                                {% for key, value in yield_item.inputs.items() %}
+                                                                {% if key != 'crop_type' and key != 'crop_type' %}
+                                                                <div class="col-md-4">
+                                                                    <small class="text-muted d-block">
+                                                                        <strong>{{ key|replace('_', ' ')|title }}:</strong> {{ value }}
+                                                                    </small>
+                                                                </div>
+                                                                {% endif %}
+                                                                {% endfor %}
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-4 text-end">
+                                                        <div class="yield-result">
+                                                            <div class="h4 text-success mb-0">
+                                                                {{ '%.3f'|format(yield_item.predicted_yield_ton_per_acre) }}
+                                                            </div>
+                                                            <small class="text-muted">ton/acre</small>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                                {% else %}
+                                <div class="text-center py-5">
+                                    <img src="https://img.icons8.com/fluency/96/nothing-found.png" alt="No Yields">
+                                    <h6 class="mt-3 text-muted">No yield predictions recorded for this user</h6>
+                                </div>
+                                {% endif %}
+                            </div>
+
+                            <!-- Payments Tab -->
+                            <div class="tab-pane fade" id="payments" role="tabpanel" aria-labelledby="payments-tab">
+                                {% if invoices %}
+                                <div class="row g-3">
+                                    {% for inv in invoices %}
+                                    <div class="col-md-6">
+                                        <div class="card shadow-sm">
+                                            <div class="card-body">
+                                                <div class="d-flex justify-content-between">
+                                                    <div>
+                                                        <strong>Invoice #{{ inv._id|string }}</strong>
+                                                        <div class="small text-muted">{{ inv.created_at.strftime('%Y-%m-%d') if inv.created_at else '' }}</div>
+                                                    </div>
+                                                    <div class="text-end">
+                                                        <div class="h5">₹{{ inv.amount }}</div>
+                                                        <div class="small text-muted">{{ inv.method }}</div>
+                                                    </div>
+                                                </div>
+                                                <div class="mt-2">
+                                                    <div class="small">Transport: {{ inv.transport.name or 'N/A' }}</div>
+                                                    <div class="small">Storage: {{ inv.storage.name or 'N/A' }}</div>
+                                                    <div class="small">Status: {{ inv.status or 'N/A' }}</div>
+                                                </div>
+                                                <div class="mt-3 d-flex justify-content-end">
+                                                    <a href="{{ url_for('admin.admin_invoice_view', invoice_id=inv._id|string) }}" class="btn btn-sm btn-outline-secondary">View</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                                {% else %}
+                                <div class="text-center py-5">
+                                    <img src="https://img.icons8.com/fluency/96/nothing-found.png" alt="No Payments">
+                                    <h6 class="mt-3 text-muted">No payments recorded for this user</h6>
+                                </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

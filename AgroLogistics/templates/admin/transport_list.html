@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Manage Transports - Admin{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Transport Providers</h2>
+        <a class="btn btn-primary" href="{{ url_for('admin.add_transport') }}">Add Transport</a>
+    </div>
+
+    <div class="row">
+        {% for t in transports %}
+        <div class="col-md-6 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5>{{ t.name }}</h5>
+                    <p class="mb-1"><strong>Vehicle:</strong> {{ t.vehicle_type }}</p>
+                    <p class="mb-1"><strong>Fare/km:</strong> ₹{{ t.fare_per_km }}</p>
+                    <p class="mb-1"><strong>Phone:</strong> {{ t.phone }}</p>
+                    {% if t.location %}
+                    <p class="mb-1"><strong>Location:</strong> {{ t.location.lat }}, {{ t.location.lng }}</p>
+                    {% endif %}
+                    <div class="mt-3">
+                        <a href="{{ url_for('admin.edit_transport', transport_id=t._id) }}" class="btn btn-sm btn-outline-primary">Edit</a>
+                        <a href="{{ url_for('admin.transport_invoices', transport_id=t._id) }}" class="btn btn-sm btn-outline-success">Invoices</a>
+                        <form action="{{ url_for('admin.delete_transport', transport_id=t._id) }}" method="POST" class="d-inline">
+                            <button class="btn btn-sm btn-outline-danger" type="submit">Delete</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% else %}
+        <p>No transport providers found.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

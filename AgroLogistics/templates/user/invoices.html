@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}Invoices - Agro-Logistics{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3><i class="las la-receipt"></i> Your Invoices</h3>
+                <a href="{{ url_for('user.search') }}" class="btn btn-outline-primary">New Search</a>
+            </div>
+
+            {% if invoices %}
+                <div class="row g-3">
+                    {% for inv in invoices %}
+                    <div class="col-md-6">
+                        <div class="card shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <strong>Invoice #{{ inv._id }}</strong>
+                                        <div class="small text-muted">{{ inv.created_at.strftime('%Y-%m-%d') if inv.created_at else '' }}</div>
+                                    </div>
+                                    <div class="text-end">
+                                        <div class="h5">₹{{ inv.amount }}</div>
+                                        <div class="small text-muted">{{ inv.method }}</div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-2">
+                                    <div class="small">Transport: {{ inv.transport.name or 'N/A' }}</div>
+                                    <div class="small">Storage: {{ inv.storage.name or 'N/A' }}</div>
+                                    <div class="small">Crop: {{ inv.crop_type or 'N/A' }} · Qty: {{ inv.quantity or 'N/A' }}t</div>
+                                </div>
+
+                                <div class="mt-3 d-flex justify-content-end">
+                                    <a href="{{ url_for('user.invoice_view', invoice_id=inv._id|string) }}" class="btn btn-sm btn-outline-secondary">View</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <div class="card p-4 text-center">
+                    <div class="text-muted">You have no invoices yet. Complete a booking to generate invoices.</div>
+                    <div class="mt-3">
+                        <a href="{{ url_for('user.search') }}" class="btn btn-primary">Start Search</a>
+                    </div>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,317 @@
+{% extends "base.html" %}
+
+{% block title %}Search - Agro-Logistics{% endblock %}
+
+{% block content %}
+<div class="search-section py-5">
+    <div class="container">
+        <div class="row justify-content-center mb-4">
+            <div class="col-lg-10">
+                <div class="page-header text-center animate-fadeInDown">
+                    <h2>
+                        <i class="las la-search"></i> Find Storage & Transport
+                    </h2>
+                    <p class="lead text-muted">
+                        Enter your crop and location details to get optimized logistics solutions
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="search-card card shadow-lg animate-fadeInUp">
+                    <div class="card-body p-4">
+                        <form method="POST" action="{{ url_for('user.search') }}">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="crop_type" class="form-label">
+                                        <i class="las la-leaf"></i> Crop Type
+                                    </label>
+                                    <select class="form-select" id="crop_type" name="crop_type" required>
+                                        <option value="">Select crop type</option>
+                                        <option value="Tomato">Tomato</option>
+                                        <option value="Potato">Potato</option>
+                                        <option value="Onion">Onion</option>
+                                        <option value="Apple">Apple</option>
+                                        <option value="Banana">Banana</option>
+                                        <option value="Mango">Mango</option>
+                                        <option value="Wheat">Wheat</option>
+                                        <option value="Rice">Rice</option>
+                                        <option value="Cabbage">Cabbage</option>
+                                        <option value="Carrot">Carrot</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="quantity" class="form-label">
+                                        <i class="las la-weight"></i> Quantity (Tons)
+                                    </label>
+                                    <input type="number" 
+                                           class="form-control" 
+                                           id="quantity" 
+                                           name="quantity" 
+                                           placeholder="e.g., 5.5"
+                                           step="0.1"
+                                           min="0.1"
+                                           required>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="origin" class="form-label">
+                                        <i class="las la-map-marker"></i> Origin (Farm Location)
+                                    </label>
+                                    <input type="text" 
+                                           class="form-control" 
+                                           id="origin" 
+                                           name="origin" 
+                                           placeholder="e.g., Nashik, Maharashtra"
+                                           required>
+                                    <small class="text-muted">Click on map to set exact origin coordinates.</small>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="destination" class="form-label">
+                                        <i class="las la-map-pin"></i> Destination (Market)
+                                    </label>
+                                    <input type="text" 
+                                           class="form-control" 
+                                           id="destination" 
+                                           name="destination" 
+                                           placeholder="e.g., Mumbai, Maharashtra"
+                                           required>
+                                    <small class="text-muted">Click on map to set exact destination coordinates.</small>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label class="form-label">Select Locations on Map</label>
+                                    <div id="search-map" style="height: 300px;"></div>
+                                    <input type="hidden" id="origin_lat" name="origin_lat">
+                                    <input type="hidden" id="origin_lng" name="origin_lng">
+                                    <input type="hidden" id="dest_lat" name="dest_lat">
+                                    <input type="hidden" id="dest_lng" name="dest_lng">
+                                    <p class="small text-muted mt-2">Click once to set origin (green marker), then click again to set destination (red marker). You can also type addresses above.</p>
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        <i class="las la-search"></i> Find Best Options
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        {% if results %}
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-10">
+                <div class="results-header text-center mb-4 animate-fadeInUp">
+                    <h3>
+                        <i class="las la-check-circle text-success"></i> 
+                        Search Results
+                    </h3>
+                </div>
+                
+                <div class="row g-4">
+                    <!-- Storage Card -->
+                    <div class="col-md-6">
+                        <div class="result-card card shadow animate-fadeInLeft">
+                            <div class="card-header bg-success text-white">
+                                <h5 class="mb-0">
+                                    <i class="las la-warehouse"></i> Recommended Storage
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="result-icon text-center mb-3">
+                                    <img src="https://img.icons8.com/?size=100&id=KZzUwSsnFykF&format=png&color=000000" alt="Storage">
+                                </div>
+                                <h4 class="text-center mb-4">{{ results.storage_name }}</h4>
+                                
+                                <div class="result-details">
+                                    <div class="detail-item">
+                                        <i class="las la-leaf"></i>
+                                        <strong>Crop:</strong> {{ results.crop_type }}
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-weight"></i>
+                                        <strong>Capacity:</strong> {{ results.quantity }} tons
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-thermometer-half"></i>
+                                        <strong>Storage Type:</strong> {{ results.storage_type or 'N/A' }}
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-phone"></i>
+                                        <strong>Phone:</strong> {{ results.storage_phone or 'N/A' }}
+                                    </div>
+                                    <div class="mt-4 text-center">
+                                        {% if results.plans and results.plans[0].transport and results.plans[0].storage %}
+                                        <a href="{{ url_for('user.payment', transport_id=results.plans[0].transport['_id']|string, storage_id=results.plans[0].storage['_id']|string, amount=results.estimated_cost, crop_type=results.crop_type, quantity=results.quantity) }}" class="btn btn-success">Proceed to Pay</a>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Transport Card -->
+                    <div class="col-md-6">
+                        <div class="result-card card shadow animate-fadeInRight">
+                            <div class="card-header bg-primary text-white">
+                                <h5 class="mb-0">
+                                    <i class="las la-truck"></i> Recommended Transporter
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="result-icon text-center mb-3">
+                                    <img src="https://img.icons8.com/fluency/96/truck.png" alt="Transport">
+                                </div>
+                                <h4 class="text-center mb-4">{{ results.transporter_name }}</h4>
+                                
+                                <div class="result-details">
+                                    <div class="detail-item">
+                                        <i class="las la-route"></i>
+                                        <strong>Distance:</strong> {{ results.distance_km or 'N/A' }} km
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-rupee-sign"></i>
+                                        <strong>Estimated Cost:</strong> ₹{{ results.estimated_cost or 'N/A' }}
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-clock"></i>
+                                        <strong>ETA:</strong> {{ results.eta_hours or 'N/A' }} hours
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-truck"></i>
+                                        <strong>Vehicle Type:</strong> {{ results.vehicle_type or 'N/A' }}
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="las la-phone"></i>
+                                        <strong>Phone:</strong> {{ results.transport_phone or 'N/A' }}
+                                    </div>
+                                    <div class="mt-4 text-center">
+                                        {% if results.plans and results.plans[0].transport and results.plans[0].storage %}
+                                        <a href="{{ url_for('user.payment', transport_id=results.plans[0].transport['_id']|string, storage_id=results.plans[0].storage['_id']|string, amount=results.estimated_cost, crop_type=results.crop_type, quantity=results.quantity) }}" class="btn btn-primary">Proceed to Pay</a>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Nearby providers lists -->
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="card shadow-sm mb-3">
+                            <div class="card-header bg-light">
+                                <h6 class="mb-0"><i class="las la-truck"></i> Nearby Transport Providers (from Origin)</h6>
+                            </div>
+                            <div class="card-body">
+                                {% if results.transports_list %}
+                                    <ul class="list-group">
+                                        {% for t in results.transports_list %}
+                                        <li class="list-group-item d-flex justify-content-between align-items-start">
+                                            <div>
+                                                <strong>{{ t.name }}</strong>
+                                                <div class="small text-muted">{{ t.vehicle_type or 'Vehicle' }} · {{ t.phone or 'N/A' }}</div>
+                                                <div class="small">Fare: ₹{{ t.fare_per_km }} / km</div>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="badge bg-primary">{{ t.distance_km or 'N/A' }} km</span>
+                                            </div>
+                                        </li>
+                                        {% endfor %}
+                                    </ul>
+                                {% else %}
+                                    <p class="text-muted mb-0">No transport providers found near the origin.</p>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card shadow-sm mb-3">
+                            <div class="card-header bg-light">
+                                <h6 class="mb-0"><i class="las la-warehouse"></i> Nearby Storage Providers (near Destination)</h6>
+                            </div>
+                            <div class="card-body">
+                                {% if results.storages_list %}
+                                    <ul class="list-group">
+                                        {% for s in results.storages_list %}
+                                        <li class="list-group-item d-flex justify-content-between align-items-start">
+                                            <div>
+                                                <strong>{{ s.name }}</strong>
+                                                <div class="small text-muted">{{ s.storage_type or 'Storage' }} · {{ s.phone or 'N/A' }}</div>
+                                                <div class="small">Fare: ₹{{ s.fare_per_day }} / day</div>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="badge bg-success">{{ s.distance_km or 'N/A' }} km</span>
+                                            </div>
+                                        </li>
+                                        {% endfor %}
+                                    </ul>
+                                {% else %}
+                                    <p class="text-muted mb-0">No storage providers found near the destination.</p>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+<script>
+    // Setup map for selecting origin and destination
+    const map = L.map('search-map').setView([20.5937, 78.9629], 6);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19}).addTo(map);
+    let originMarker = null;
+    let destMarker = null;
+    let clickStage = 0; // 0 -> origin next, 1 -> destination next
+    // Use distinct colored markers for clarity
+    const originIcon = L.icon({
+        iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-green.png',
+        iconSize: [25, 41],
+        iconAnchor: [12, 41],
+        popupAnchor: [1, -34],
+        shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.3/images/marker-shadow.png',
+        shadowSize: [41, 41]
+    });
+    const destIcon = L.icon({
+        iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png',
+        iconSize: [25, 41],
+        iconAnchor: [12, 41],
+        popupAnchor: [1, -34],
+        shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.3/images/marker-shadow.png',
+        shadowSize: [41, 41]
+    });
+
+    map.on('click', function(e) {
+        const {lat, lng} = e.latlng;
+        if (clickStage === 0) {
+            document.getElementById('origin_lat').value = lat;
+            document.getElementById('origin_lng').value = lng;
+            document.getElementById('origin').value = document.getElementById('origin').value || `${lat.toFixed(5)}, ${lng.toFixed(5)}`;
+            if (originMarker) { originMarker.setLatLng([lat, lng]); } else { originMarker = L.marker([lat, lng], {icon: originIcon}).addTo(map); }
+            clickStage = 1;
+        } else {
+            document.getElementById('dest_lat').value = lat;
+            document.getElementById('dest_lng').value = lng;
+            document.getElementById('destination').value = document.getElementById('destination').value || `${lat.toFixed(5)}, ${lng.toFixed(5)}`;
+            if (destMarker) { destMarker.setLatLng([lat, lng]); } else { destMarker = L.marker([lat, lng], {icon: destIcon}).addTo(map); }
+            clickStage = 0;
+        }
+    });
+</script>
+{% endblock %}

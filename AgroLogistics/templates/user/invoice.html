@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Invoice - Agro-Logistics{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0"><i class="las la-file-invoice"></i> Invoice</h5>
+                </div>
+                <div class="card-body">
+                    <div class="mb-4">
+                        <h4>Invoice #{{ invoice._id|string }}</h4>
+                        <div class="small text-muted">Created: {{ invoice.created_at.strftime('%Y-%m-%d %H:%M:%S') if invoice.created_at else '' }}</div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <h6>Payer</h6>
+                            <div>{{ invoice.user_name }}</div>
+                        </div>
+                        <div class="col-md-6 text-end">
+                            <h6>Status</h6>
+                            <div class="badge bg-success">{{ invoice.status }}</div>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <h6>Transport</h6>
+                            <div>{{ invoice.transport.name or 'N/A' }}</div>
+                            <div class="small text-muted">{{ invoice.transport.phone or '' }}</div>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Storage</h6>
+                            <div>{{ invoice.storage.name or 'N/A' }}</div>
+                            <div class="small text-muted">{{ invoice.storage.phone or '' }}</div>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <h6>Crop</h6>
+                            <div>{{ invoice.crop_type or 'N/A' }}</div>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Quantity</h6>
+                            <div>{{ invoice.quantity or 'N/A' }} tons</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>Total</h5>
+                        </div>
+                        <div class="col-md-6 text-end">
+                            <h3>₹{{ invoice.amount }}</h3>
+                            <div class="small text-muted">Method: {{ invoice.method }}</div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="{{ url_for('user.invoices') }}" class="btn btn-outline-secondary">Back to Invoices</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+
+{% block title %}Predicted Yields - Admin{% endblock %}
+
+{% block content %}
+<div class="admin-section py-5">
+    <div class="container-fluid">
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="page-header animate-fadeInDown">
+                    <h2>
+                        <i class="las la-seedling"></i> Predicted Yields Management
+                    </h2>
+                    <p class="lead text-muted">View and manage all crop yield predictions</p>
+                    <div class="mt-3">
+                        <a href="{{ url_for('admin.dashboard') }}" class="btn btn-outline-secondary">
+                            <i class="las la-arrow-left"></i> Back to Dashboard
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow-sm animate-fadeInUp">
+                    <div class="card-header bg-white">
+                        <h5 class="mb-0">
+                            <i class="las la-list"></i> All Predicted Yields
+                        </h5>
+                    </div>
+                    <div class="card-body p-0">
+                        {% if predicted_yields %}
+                        <div class="table-responsive">
+                            <table class="table table-hover mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>#</th>
+                                        <th>User</th>
+                                        <th>Crop Type</th>
+                                        <th>Predicted Yield</th>
+                                        <th>Created</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for yield_item in predicted_yields %}
+                                    <tr>
+                                        <td>{{ loop.index }}</td>
+                                        <td>
+                                            {% set user = users.get(yield_item.user_id|string) %}
+                                            {% if user %}
+                                                <i class="las la-user-circle text-primary"></i>
+                                                {{ user.name }}
+                                            {% else %}
+                                                <small class="text-muted">Unknown User</small>
+                                            {% endif %}
+                                        </td>
+                                        <td>
+                                            <span class="badge bg-success">
+                                                {{ yield_item.inputs.crop_type or yield_item.inputs['crop_type'] }}
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <strong>{{ '%.3f'|format(yield_item.predicted_yield_ton_per_acre) }} ton/acre</strong>
+                                        </td>
+                                        <td>
+                                            <small class="text-muted">
+                                                {{ yield_item.created_at.strftime('%Y-%m-%d %H:%M') }}
+                                            </small>
+                                        </td>
+                                        <td>
+                                            <a href="{{ url_for('admin.edit_predicted_yield', yield_id=yield_item._id) }}" 
+                                               class="btn btn-sm btn-outline-primary">
+                                                <i class="las la-edit"></i> Edit
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                        {% else %}
+                        <div class="text-center py-5">
+                            <img src="https://img.icons8.com/fluency/96/nothing-found.png" alt="No Predictions">
+                            <h5 class="mt-3">No Predicted Yields Yet</h5>
+                            <p class="text-muted">Users haven't made any yield predictions yet.</p>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

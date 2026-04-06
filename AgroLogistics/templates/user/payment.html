@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}Payment - Agro-Logistics{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="las la-credit-card"></i> Payment</h5>
+                </div>
+                <div class="card-body">
+                    <p class="lead">Complete payment to confirm booking for your selected transport and storage.</p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <h6 class="mb-2"><i class="las la-truck"></i> Transport</h6>
+                                {% if transport %}
+                                    <strong>{{ transport.name }}</strong>
+                                    <div class="small text-muted">{{ transport.vehicle_type or 'Vehicle' }} · {{ transport.phone or 'N/A' }}</div>
+                                {% else %}
+                                    <div class="text-muted">No transport selected</div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card p-3">
+                                <h6 class="mb-2"><i class="las la-warehouse"></i> Storage</h6>
+                                {% if storage %}
+                                    <strong>{{ storage.name }}</strong>
+                                    <div class="small text-muted">{{ storage.storage_type or 'Storage' }} · {{ storage.phone or 'N/A' }}</div>
+                                {% else %}
+                                    <div class="text-muted">No storage selected</div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+
+                    <form method="POST" action="{{ url_for('user.payment') }}">
+                        <input type="hidden" name="transport_id" value="{{ transport['_id']|string if transport }}">
+                        <input type="hidden" name="storage_id" value="{{ storage['_id']|string if storage }}">
+                        <input type="hidden" name="crop_type" value="{{ crop_type }}">
+                        <input type="hidden" name="quantity" value="{{ quantity }}">
+
+                        <div class="mb-3">
+                            <label class="form-label"><strong>Amount</strong></label>
+                            <div class="h4">₹{{ amount or '0.00' }}</div>
+                            <input type="hidden" name="amount" value="{{ amount }}">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label"><strong>Payment Method</strong></label>
+                            <div class="list-group">
+                                <label class="list-group-item">
+                                    <input class="form-check-input me-2" type="radio" name="method" value="UPI" checked> UPI
+                                </label>
+                                <label class="list-group-item">
+                                    <input class="form-check-input me-2" type="radio" name="method" value="Card"> Card
+                                </label>
+                                <label class="list-group-item">
+                                    <input class="form-check-input me-2" type="radio" name="method" value="Netbanking"> Netbanking
+                                </label>
+                                <label class="list-group-item">
+                                    <input class="form-check-input me-2" type="radio" name="method" value="Wallet"> Wallet
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-success btn-lg">Pay ₹{{ amount or '0.00' }}</button>
+                            <a href="{{ url_for('user.search') }}" class="btn btn-secondary">Back to Search</a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,1001 @@
+crop_type,soil_type,soil_ph,rainfall_mm,temperature_C,humidity_percent,fertilizer_type,fertilizer_amount_kg,irrigation_type,pest_infestation_level,crop_yield_ton_per_acre
+Rice,Alluvial,6.75,1435.9,33.3,61.9,Vermicompost,55.9,Furrow,1.6,0.44
+Cotton,Red,5.59,1326.0,30.0,69.6,DAP,24.7,Tube Well,9.7,0.04
+Rice,Saline,9.25,476.0,19.5,32.8,Phosphate Rock,90.0,Drip,5.2,0.15
+Wheat,Black,6.93,578.6,30.3,29.8,Compost,87.2,Furrow,3.7,0.17
+Soybean,Saline,8.68,1220.7,20.0,56.0,Urea,156.3,Tube Well,0.5,0.44
+Cotton,Peaty,4.72,421.7,16.6,86.4,Phosphate Rock,242.1,Furrow,8.1,0.12
+Mustard,Saline,8.46,327.0,32.1,50.8,Vermicompost,48.1,Drip,5.0,0.02
+Corn,Sandy,5.55,1382.1,21.5,66.4,Potash,91.7,Pivot,5.2,0.59
+Corn,Clay,6.82,440.3,39.2,74.3,Potash,236.1,Sprinkler,8.9,0.32
+Rice,Sandy,6.4,1398.4,17.2,33.7,DAP,30.4,Rain-fed,3.3,0.14
+Millet,Saline,8.58,552.8,35.7,45.0,Vermicompost,84.6,Drip,5.4,0.1
+Mustard,Peaty,3.78,1242.9,16.9,89.1,DAP,197.6,Canal,2.0,0.29
+Rice,Peaty,3.51,1260.1,32.7,71.0,Vermicompost,197.4,Tank,0.7,1.31
+Millet,Saline,8.54,350.6,36.6,63.6,Compost,96.1,Sprinkler,0.6,0.12
+Wheat,Clay,6.47,622.7,33.2,64.6,Vermicompost,224.1,Sprinkler,4.7,0.54
+Cotton,Black,6.62,1127.2,34.0,59.3,Phosphate Rock,197.3,Pivot,4.9,0.61
+Mustard,Laterite,5.55,755.8,15.6,27.6,NPK,27.2,Rain-fed,6.4,0.02
+Millet,Clay,6.47,861.1,37.7,37.5,Vermicompost,114.4,Sprinkler,7.6,0.16
+Tea,Red,5.84,300.1,22.2,31.3,Ammonium Sulphate,233.8,Furrow,8.1,0.13
+Corn,Silty,6.95,1332.9,35.1,33.1,Phosphate Rock,225.3,Pivot,5.4,1.02
+Soybean,Clay,7.21,1364.9,23.0,27.7,Potash,72.4,Drip,4.3,0.12
+Cotton,Alluvial,7.64,1318.9,15.2,55.8,Potash,116.0,Canal,2.2,0.32
+Sugarcane,Black,6.62,638.9,38.6,42.6,Compost,139.3,Tank,7.0,4.97
+Millet,Clay,6.55,1463.3,39.1,37.6,Gypsum,134.4,Canal,3.0,0.34
+Mustard,Red,5.93,248.0,30.2,55.2,Vermicompost,31.8,Flood,2.8,0.02
+Cotton,Peaty,5.32,511.4,18.6,54.3,Ammonium Sulphate,246.7,Pivot,2.4,0.37
+Tea,Sandy,6.51,1190.1,20.9,71.0,Biofertilizer,104.6,Canal,6.3,0.32
+Millet,Clay,6.95,896.5,17.3,78.5,NPK,93.8,Tube Well,1.9,0.22
+Mustard,Black,6.54,968.2,31.9,21.2,Urea,137.8,Sprinkler,2.3,0.17
+Corn,Red,6.47,426.7,32.3,47.1,Phosphate Rock,235.4,Tank,1.4,0.84
+Rice,Sandy,6.01,347.5,38.1,81.4,Phosphate Rock,79.3,Tank,6.6,0.1
+Mustard,Peaty,5.13,921.8,28.2,36.9,Vermicompost,41.4,Tube Well,9.0,0.03
+Wheat,Black,7.4,1023.0,23.5,44.4,Ammonium Sulphate,187.0,Pivot,9.0,0.45
+Millet,Black,7.39,1213.8,31.1,25.9,Vermicompost,57.2,Canal,9.0,0.07
+Corn,Silty,6.91,212.0,17.5,66.4,Urea,21.2,Pivot,1.6,0.04
+Soybean,Red,6.32,1099.5,31.3,35.7,Ammonium Sulphate,183.8,Sprinkler,2.4,0.44
+Sugarcane,Peaty,4.15,1170.4,31.2,79.4,Biofertilizer,171.3,Furrow,5.7,11.45
+Corn,Laterite,4.69,678.0,21.6,37.1,NPK,243.8,Tube Well,3.9,0.95
+Soybean,Alluvial,7.78,1020.5,34.9,55.2,Biofertilizer,152.7,Rain-fed,4.9,0.32
+Mustard,Alluvial,6.39,1139.2,22.0,21.7,DAP,168.5,Rain-fed,1.8,0.28
+Sugarcane,Clay,7.41,1440.1,37.9,45.9,Urea,23.6,Furrow,9.3,0.95
+Tea,Black,6.93,1456.7,39.1,79.7,DAP,87.7,Well,3.9,0.19
+Rice,Peaty,5.2,612.0,19.2,59.0,NPK,235.3,Flood,7.0,0.59
+Mustard,Peaty,4.64,326.3,30.4,89.3,NPK,52.2,Pivot,5.2,0.02
+Soybean,Saline,9.32,1163.0,32.4,69.2,Phosphate Rock,102.7,Furrow,2.9,0.24
+Soybean,Clay,7.21,1253.1,36.7,83.9,Vermicompost,137.6,Canal,5.0,0.23
+Millet,Silty,7.2,1045.0,32.5,75.7,Ammonium Sulphate,224.7,Well,3.4,0.68
+Rice,Clay,6.56,322.2,29.5,22.5,Compost,127.1,Sprinkler,5.4,0.16
+Millet,Alluvial,6.57,968.1,15.8,22.6,Biofertilizer,209.2,Tube Well,3.6,0.35
+Cotton,Saline,8.19,878.9,34.2,35.1,Compost,163.3,Drip,0.9,0.43
+Rice,Alluvial,6.1,890.8,28.5,64.6,Compost,187.0,Sprinkler,9.8,0.54
+Wheat,Laterite,5.53,619.8,34.9,39.0,DAP,121.0,Tube Well,0.8,0.3
+Cotton,Loamy,6.04,1451.4,35.9,68.7,Gypsum,114.1,Furrow,1.7,0.4
+Soybean,Red,5.73,525.3,28.7,70.0,Biofertilizer,171.8,Tank,2.8,0.25
+Mustard,Clay,7.43,1159.3,28.9,62.8,Gypsum,116.5,Canal,2.5,0.24
+Cotton,Black,6.86,1185.2,15.4,28.1,DAP,30.6,Canal,0.4,0.07
+Millet,Sandy,6.78,1114.8,26.9,26.8,Phosphate Rock,133.1,Well,4.7,0.29
+Wheat,Black,6.67,764.0,25.0,63.1,Urea,166.1,Canal,0.5,0.86
+Millet,Black,6.87,1013.6,27.6,80.0,Compost,171.5,Furrow,1.6,0.58
+Cotton,Peaty,3.64,1035.1,15.7,61.0,Gypsum,236.3,Flood,5.8,0.44
+Pulses,Red,6.08,1036.3,26.5,58.2,Vermicompost,236.5,Well,3.9,0.4
+Cotton,Black,7.46,1377.0,19.9,24.9,Gypsum,43.2,Tube Well,0.2,0.11
+Rice,Alluvial,6.19,1087.9,16.8,42.3,Ammonium Sulphate,214.3,Drip,0.2,1.35
+Rice,Clay,7.22,566.4,18.0,68.8,NPK,164.7,Canal,8.8,0.27
+Mustard,Silty,7.1,1244.5,22.1,32.4,Compost,192.6,Canal,8.1,0.19
+Wheat,Red,6.99,736.4,24.3,74.3,Phosphate Rock,98.4,Drip,9.3,0.17
+Pulses,Loamy,7.29,757.7,33.8,72.8,Gypsum,43.7,Pivot,9.0,0.02
+Pulses,Peaty,4.51,1274.4,23.0,82.7,Gypsum,109.5,Flood,0.1,0.17
+Cotton,Loamy,7.36,318.7,23.0,86.5,Compost,238.6,Drip,5.7,0.14
+Tea,Peaty,4.76,783.0,22.3,43.0,Urea,174.7,Rain-fed,7.5,0.3
+Wheat,Alluvial,7.58,1226.5,17.3,54.6,Biofertilizer,33.2,Well,5.5,0.14
+Soybean,Peaty,4.38,1354.0,23.8,28.2,NPK,52.9,Drip,7.6,0.06
+Soybean,Black,7.12,331.5,17.1,69.1,NPK,36.7,Sprinkler,8.2,0.02
+Tea,Black,7.21,305.8,17.1,89.1,Compost,106.1,Canal,3.7,0.1
+Rice,Saline,9.22,1431.4,39.7,72.7,Compost,106.5,Tank,0.8,0.59
+Tea,Alluvial,7.55,925.9,25.6,83.4,Biofertilizer,45.6,Sprinkler,4.9,0.11
+Pulses,Saline,8.02,809.3,16.4,28.3,Biofertilizer,47.0,Tube Well,6.5,0.03
+Millet,Loamy,7.12,958.4,39.1,46.2,Compost,85.7,Rain-fed,8.7,0.12
+Cotton,Loamy,6.34,1452.2,15.3,87.9,Phosphate Rock,29.9,Flood,8.9,0.03
+Sugarcane,Silty,6.79,1490.9,16.8,58.8,Potash,242.9,Sprinkler,5.2,19.41
+Wheat,Silty,6.94,1104.5,26.4,63.9,Biofertilizer,154.4,Tank,9.0,0.41
+Rice,Black,6.55,565.3,38.8,82.3,Ammonium Sulphate,124.8,Furrow,6.2,0.25
+Soybean,Loamy,6.42,444.6,26.6,44.7,NPK,154.2,Rain-fed,0.8,0.22
+Rice,Clay,7.46,1482.1,32.5,57.5,Potash,91.2,Pivot,8.1,0.36
+Corn,Silty,7.03,411.4,37.8,77.6,Ammonium Sulphate,238.5,Pivot,7.3,0.37
+Tea,Peaty,4.73,743.7,38.3,80.6,Urea,30.4,Tube Well,0.3,0.06
+Sugarcane,Black,6.88,1253.7,39.7,30.5,NPK,156.7,Pivot,3.8,10.03
+Rice,Black,7.47,1294.8,36.0,52.8,Ammonium Sulphate,115.4,Flood,2.7,0.71
+Sugarcane,Loamy,6.08,1324.1,35.3,90.0,Biofertilizer,249.2,Furrow,5.6,14.79
+Millet,Clay,7.15,1428.2,36.2,37.3,Vermicompost,123.6,Tube Well,1.3,0.37
+Mustard,Loamy,7.43,988.0,20.7,67.0,Urea,162.2,Sprinkler,3.6,0.32
+Pulses,Loamy,6.17,1073.0,28.0,74.1,Urea,139.6,Drip,8.5,0.12
+Millet,Red,6.33,929.2,36.9,48.2,Vermicompost,50.8,Flood,0.3,0.18
+Mustard,Peaty,5.01,1006.4,32.6,34.9,Phosphate Rock,51.4,Tube Well,0.1,0.08
+Wheat,Black,6.85,966.9,24.8,50.6,DAP,228.0,Flood,3.5,1.1
+Soybean,Alluvial,7.03,1218.7,24.9,63.5,Potash,218.3,Tank,9.5,0.29
+Soybean,Red,5.72,1404.6,27.3,38.1,Phosphate Rock,125.6,Flood,9.8,0.13
+Wheat,Loamy,6.74,627.4,30.8,36.8,Potash,37.4,Drip,1.3,0.1
+Millet,Clay,6.19,397.5,18.5,64.9,Compost,61.8,Sprinkler,3.5,0.07
+Millet,Peaty,5.29,816.2,31.7,32.1,Phosphate Rock,64.2,Tank,0.4,0.17
+Corn,Clay,6.25,562.2,19.4,26.2,NPK,47.7,Flood,4.6,0.13
+Pulses,Alluvial,6.41,673.6,27.6,68.3,NPK,29.0,Rain-fed,8.0,0.02
+Pulses,Clay,6.94,306.3,36.8,84.5,Vermicompost,34.0,Flood,2.8,0.01
+Rice,Sandy,6.71,1172.7,19.6,34.7,Urea,105.2,Well,4.8,0.45
+Cotton,Clay,6.93,679.6,26.6,72.3,Gypsum,28.4,Rain-fed,2.5,0.07
+Sugarcane,Clay,7.07,1363.8,27.8,57.2,Compost,44.6,Drip,4.5,4.75
+Cotton,Sandy,6.3,515.2,21.7,46.4,Potash,24.6,Pivot,3.2,0.04
+Rice,Loamy,6.32,625.7,18.0,82.3,Potash,156.5,Tube Well,6.8,0.33
+Pulses,Peaty,5.08,848.0,17.2,57.6,Potash,155.0,Drip,7.5,0.12
+Rice,Loamy,6.65,365.9,22.1,45.4,NPK,168.6,Tank,5.7,0.29
+Sugarcane,Alluvial,6.71,1482.5,30.1,36.6,DAP,43.4,Tank,1.5,4.59
+Pulses,Laterite,4.99,408.9,19.7,40.0,Potash,59.9,Canal,9.0,0.02
+Tea,Peaty,3.66,881.9,25.3,88.8,DAP,45.8,Canal,4.0,0.1
+Tea,Clay,7.45,1325.2,35.4,38.1,Vermicompost,59.3,Drip,6.7,0.1
+Pulses,Alluvial,7.86,923.8,29.3,39.6,Ammonium Sulphate,197.0,Tube Well,1.9,0.27
+Cotton,Laterite,5.15,753.1,27.7,37.0,Phosphate Rock,46.4,Sprinkler,6.1,0.07
+Millet,Saline,8.43,955.6,18.9,53.7,Potash,142.5,Sprinkler,0.5,0.44
+Sugarcane,Peaty,4.17,374.7,16.6,89.3,Vermicompost,94.1,Canal,8.1,1.27
+Millet,Sandy,5.88,1086.0,34.0,61.7,Vermicompost,128.5,Tube Well,4.1,0.41
+Corn,Clay,6.52,1408.4,35.8,87.6,Phosphate Rock,48.6,Canal,7.3,0.18
+Corn,Saline,9.41,435.6,16.7,71.9,Biofertilizer,152.1,Pivot,8.4,0.22
+Pulses,Peaty,3.78,1233.8,20.0,31.5,Urea,57.8,Pivot,8.1,0.03
+Sugarcane,Clay,7.0,880.0,24.0,81.4,Phosphate Rock,110.3,Tank,8.2,5.02
+Tea,Laterite,5.38,690.0,26.6,41.1,Gypsum,192.0,Well,5.0,0.36
+Mustard,Clay,6.35,1369.4,24.6,58.0,Ammonium Sulphate,228.5,Well,6.2,0.38
+Corn,Black,6.62,1421.8,30.7,43.4,Vermicompost,52.0,Tube Well,7.9,0.22
+Tea,Laterite,5.74,893.5,37.3,75.2,DAP,54.9,Furrow,3.1,0.13
+Sugarcane,Clay,6.37,1167.1,15.8,59.9,Compost,195.4,Flood,8.8,9.81
+Wheat,Alluvial,6.68,1267.6,17.8,79.3,Compost,49.3,Well,4.0,0.22
+Tea,Black,7.3,394.9,20.7,70.6,Gypsum,185.6,Canal,6.4,0.22
+Tea,Clay,7.04,905.5,21.3,44.2,Phosphate Rock,61.8,Well,9.1,0.11
+Pulses,Clay,6.88,721.1,26.6,86.3,NPK,55.3,Drip,5.9,0.04
+Rice,Sandy,6.26,994.9,15.5,81.0,Compost,234.4,Flood,5.7,0.86
+Soybean,Silty,7.04,1399.2,32.7,30.7,Urea,152.5,Tube Well,6.1,0.23
+Cotton,Black,6.92,1157.4,38.4,84.8,Gypsum,123.7,Flood,1.1,0.36
+Mustard,Peaty,5.47,1290.6,18.1,84.5,Ammonium Sulphate,220.1,Tank,5.2,0.29
+Millet,Silty,6.89,718.7,16.4,43.5,Biofertilizer,204.7,Tube Well,0.0,0.44
+Mustard,Silty,6.5,717.6,28.4,84.4,Vermicompost,99.7,Furrow,3.5,0.11
+Sugarcane,Peaty,4.98,787.9,20.6,51.7,Gypsum,52.4,Furrow,1.8,4.25
+Sugarcane,Silty,6.75,744.6,37.9,45.4,DAP,153.5,Pivot,6.3,7.26
+Cotton,Loamy,6.02,1062.6,19.5,87.3,Potash,54.2,Rain-fed,4.1,0.11
+Soybean,Black,6.59,1495.9,27.6,61.7,NPK,35.4,Flood,7.5,0.07
+Cotton,Sandy,5.81,1367.5,20.1,33.3,NPK,28.4,Furrow,4.7,0.06
+Rice,Sandy,6.35,285.4,34.4,51.7,Phosphate Rock,140.6,Rain-fed,4.4,0.23
+Soybean,Silty,6.6,927.5,18.9,32.7,Phosphate Rock,218.2,Drip,9.5,0.18
+Cotton,Sandy,6.06,552.0,31.1,48.6,Phosphate Rock,25.8,Tank,1.6,0.05
+Wheat,Saline,9.07,1056.6,15.7,35.5,Phosphate Rock,73.1,Well,6.7,0.2
+Wheat,Laterite,4.54,335.3,35.0,32.5,Vermicompost,170.1,Canal,2.4,0.18
+Pulses,Peaty,3.7,516.1,33.1,79.9,Ammonium Sulphate,211.0,Tank,4.0,0.12
+Cotton,Silty,7.0,466.5,22.3,82.7,Compost,23.0,Pivot,0.9,0.03
+Pulses,Silty,6.31,234.5,19.5,60.8,Urea,116.9,Canal,8.9,0.02
+Millet,Sandy,6.73,644.4,21.5,46.6,NPK,155.8,Well,2.7,0.3
+Corn,Saline,8.94,732.2,28.8,50.5,Ammonium Sulphate,87.7,Drip,9.5,0.21
+Pulses,Saline,9.15,382.1,36.7,54.1,Biofertilizer,225.7,Drip,8.0,0.06
+Rice,Sandy,6.14,229.2,21.7,57.9,NPK,165.7,Well,2.6,0.27
+Corn,Alluvial,6.28,1285.4,39.6,56.8,Vermicompost,59.5,Canal,2.7,0.41
+Millet,Clay,6.03,1388.6,17.9,60.4,Gypsum,83.0,Rain-fed,5.5,0.2
+Millet,Sandy,6.48,1278.7,20.2,20.8,Vermicompost,51.5,Canal,9.0,0.05
+Sugarcane,Black,7.37,976.6,30.0,66.6,Gypsum,60.3,Drip,9.1,3.22
+Soybean,Alluvial,6.84,698.1,28.0,23.3,Potash,58.2,Furrow,7.4,0.05
+Rice,Alluvial,6.17,984.1,21.1,47.3,Urea,86.4,Furrow,3.6,0.48
+Cotton,Alluvial,7.44,586.3,29.2,53.3,Biofertilizer,172.6,Flood,9.4,0.17
+Cotton,Red,6.6,479.4,15.8,38.4,Gypsum,156.9,Sprinkler,0.5,0.21
+Tea,Clay,6.74,975.9,23.4,74.0,Gypsum,44.5,Pivot,0.8,0.2
+Millet,Red,6.59,844.1,32.2,50.4,Biofertilizer,76.7,Tank,8.2,0.13
+Rice,Red,6.7,1103.1,21.8,61.3,Vermicompost,103.0,Sprinkler,0.9,0.84
+Tea,Alluvial,7.83,377.9,38.8,51.2,Vermicompost,62.6,Tank,5.4,0.05
+Pulses,Sandy,6.81,1151.9,35.2,66.1,Compost,179.2,Sprinkler,8.5,0.15
+Tea,Clay,6.37,836.3,20.5,89.1,DAP,237.1,Pivot,0.4,0.82
+Tea,Black,7.21,1402.8,19.5,59.8,Biofertilizer,230.6,Drip,0.3,1.31
+Millet,Peaty,4.89,586.6,38.1,88.0,Phosphate Rock,237.2,Rain-fed,4.7,0.27
+Rice,Peaty,5.22,1297.9,23.0,78.0,Potash,28.5,Drip,6.0,0.12
+Pulses,Silty,6.35,356.7,16.9,68.7,DAP,98.2,Canal,7.2,0.03
+Millet,Silty,6.1,609.9,28.5,75.4,NPK,93.3,Canal,6.3,0.13
+Corn,Peaty,5.27,1000.6,20.8,21.7,Vermicompost,220.1,Tank,0.2,1.37
+Soybean,Silty,7.31,887.6,38.5,75.9,Gypsum,249.5,Canal,3.5,0.44
+Tea,Loamy,7.15,722.5,27.0,63.9,Potash,220.9,Furrow,9.8,0.27
+Rice,Loamy,7.15,743.1,25.5,71.6,Gypsum,74.9,Furrow,1.1,0.42
+Mustard,Saline,8.53,573.4,22.4,36.4,Biofertilizer,29.7,Canal,0.2,0.03
+Millet,Alluvial,7.98,756.1,24.6,67.6,Gypsum,70.2,Rain-fed,9.5,0.08
+Corn,Silty,7.18,316.2,25.4,81.5,Compost,237.3,Rain-fed,4.7,0.47
+Sugarcane,Laterite,5.73,417.1,39.8,36.2,Vermicompost,236.8,Tank,6.5,5.07
+Sugarcane,Peaty,4.72,866.5,20.8,32.4,Urea,70.7,Tube Well,1.9,4.89
+Cotton,Black,7.28,655.2,16.4,87.8,Compost,223.3,Canal,9.3,0.14
+Mustard,Peaty,5.49,426.1,24.9,73.1,Compost,180.1,Well,1.5,0.16
+Mustard,Silty,7.22,491.8,20.6,57.6,Urea,156.4,Sprinkler,5.8,0.13
+Sugarcane,Clay,6.14,1340.7,21.6,29.1,Phosphate Rock,224.4,Furrow,9.6,7.74
+Sugarcane,Saline,9.29,1252.4,31.4,58.6,Potash,40.0,Well,4.1,3.72
+Soybean,Peaty,4.25,537.7,33.1,54.7,Potash,38.6,Canal,2.2,0.05
+Soybean,Laterite,5.87,299.0,36.3,54.7,Potash,130.5,Well,5.9,0.07
+Sugarcane,Loamy,7.24,652.2,32.0,59.6,Vermicompost,81.4,Furrow,8.8,3.13
+Rice,Clay,7.2,1056.0,36.3,80.7,Potash,182.9,Sprinkler,8.4,0.52
+Soybean,Red,6.55,1084.2,30.5,72.7,Compost,56.5,Furrow,8.8,0.08
+Mustard,Loamy,7.31,238.0,35.6,29.0,Biofertilizer,97.1,Tube Well,7.4,0.02
+Tea,Loamy,6.24,1263.4,35.8,55.5,DAP,21.5,Furrow,2.9,0.07
+Sugarcane,Clay,6.93,1475.5,30.8,38.2,Potash,165.8,Flood,5.4,12.41
+Sugarcane,Alluvial,7.56,339.1,34.0,57.9,Ammonium Sulphate,241.5,Flood,3.4,8.36
+Sugarcane,Alluvial,7.27,1411.6,17.6,85.6,Urea,178.2,Tube Well,0.7,15.58
+Sugarcane,Red,5.95,1120.6,16.7,60.8,Gypsum,99.6,Sprinkler,6.2,7.06
+Wheat,Saline,8.07,1333.0,39.3,87.8,Vermicompost,192.4,Well,1.3,0.58
+Mustard,Silty,7.14,232.0,15.6,42.7,Potash,132.4,Flood,7.7,0.03
+Wheat,Loamy,7.02,779.7,21.8,89.8,Gypsum,118.0,Sprinkler,4.5,0.34
+Rice,Sandy,5.75,1233.3,32.3,35.5,Gypsum,38.9,Sprinkler,6.8,0.14
+Tea,Alluvial,7.31,555.2,38.8,30.6,NPK,119.4,Flood,9.4,0.06
+Rice,Peaty,4.34,1030.1,24.9,39.2,Phosphate Rock,246.3,Tank,4.1,1.2
+Tea,Saline,9.34,498.9,20.3,22.2,Compost,169.9,Tube Well,3.7,0.21
+Pulses,Silty,7.3,815.2,39.2,33.0,Gypsum,219.8,Pivot,7.8,0.11
+Tea,Sandy,6.66,1298.2,34.0,63.8,Vermicompost,50.2,Tank,0.3,0.21
+Cotton,Clay,7.38,1001.6,34.9,53.7,Vermicompost,47.0,Sprinkler,1.3,0.18
+Corn,Clay,7.03,759.4,20.0,54.4,NPK,34.8,Tube Well,5.8,0.16
+Rice,Red,5.9,1236.8,22.8,51.9,Urea,22.7,Canal,0.7,0.17
+Mustard,Saline,8.59,823.9,30.0,40.4,Gypsum,179.8,Pivot,8.6,0.12
+Wheat,Clay,7.17,251.5,27.0,27.3,Vermicompost,75.7,Pivot,9.9,0.03
+Mustard,Black,6.64,848.6,30.5,69.2,Compost,148.7,Pivot,0.1,0.28
+Tea,Clay,6.49,873.0,17.2,44.5,Phosphate Rock,27.6,Sprinkler,0.8,0.11
+Soybean,Clay,6.6,372.5,29.2,68.3,NPK,204.1,Pivot,2.0,0.24
+Corn,Black,6.67,335.9,30.9,69.5,Urea,27.3,Flood,9.4,0.03
+Sugarcane,Saline,8.08,903.7,32.7,81.0,Biofertilizer,184.2,Pivot,8.0,8.29
+Mustard,Black,6.84,1259.3,17.0,82.6,Gypsum,145.9,Pivot,8.2,0.14
+Pulses,Loamy,6.68,1036.7,28.2,71.2,Ammonium Sulphate,38.8,Tube Well,0.6,0.08
+Mustard,Silty,6.37,407.4,36.8,35.3,DAP,244.4,Tank,3.4,0.12
+Wheat,Sandy,5.77,1226.6,31.5,54.9,Potash,147.7,Tank,7.2,0.44
+Sugarcane,Alluvial,6.46,1495.2,39.4,65.5,DAP,65.9,Furrow,6.8,4.25
+Tea,Saline,8.11,239.8,21.4,52.4,Urea,219.7,Pivot,7.3,0.14
+Tea,Alluvial,7.49,753.1,23.6,46.0,NPK,247.2,Well,0.4,0.83
+Soybean,Silty,7.3,952.3,26.0,70.8,Vermicompost,131.9,Flood,8.7,0.18
+Tea,Sandy,6.85,748.2,21.9,61.5,Gypsum,229.8,Sprinkler,2.1,0.84
+Mustard,Laterite,5.75,1021.0,33.3,29.2,Phosphate Rock,184.6,Rain-fed,9.1,0.11
+Millet,Black,6.68,508.8,39.3,32.7,NPK,216.5,Rain-fed,4.9,0.22
+Pulses,Silty,6.37,1332.0,26.1,56.0,Vermicompost,102.6,Canal,5.9,0.14
+Soybean,Alluvial,6.33,708.4,39.2,38.1,Gypsum,171.0,Sprinkler,3.3,0.23
+Millet,Loamy,7.16,370.1,39.2,51.8,Potash,74.3,Sprinkler,0.7,0.1
+Pulses,Peaty,3.84,875.7,23.4,78.0,Urea,119.1,Tube Well,2.5,0.14
+Mustard,Sandy,6.43,1118.8,19.2,31.7,Urea,28.4,Furrow,7.4,0.03
+Soybean,Laterite,5.83,817.0,36.1,76.4,Biofertilizer,154.6,Well,8.7,0.15
+Mustard,Alluvial,6.41,345.5,21.7,24.0,Compost,142.2,Pivot,9.4,0.04
+Soybean,Red,5.56,358.7,26.3,85.4,Vermicompost,92.7,Well,5.1,0.06
+Mustard,Black,6.54,392.8,39.7,87.6,Urea,21.1,Tank,9.5,0.0
+Cotton,Red,6.46,1328.3,26.4,56.1,Vermicompost,132.4,Tube Well,6.7,0.33
+Wheat,Peaty,3.78,239.0,22.7,69.3,Phosphate Rock,66.4,Sprinkler,6.7,0.05
+Cotton,Black,7.47,322.1,31.8,51.1,Gypsum,219.7,Sprinkler,1.8,0.26
+Corn,Silty,7.04,1289.5,38.6,67.8,Vermicompost,134.4,Tube Well,6.2,0.64
+Sugarcane,Sandy,6.8,941.8,15.8,85.2,Gypsum,178.6,Well,6.8,8.29
+Cotton,Silty,6.32,1056.6,24.8,65.6,Ammonium Sulphate,44.5,Flood,6.6,0.11
+Pulses,Clay,7.5,262.7,39.4,48.5,Biofertilizer,220.3,Tube Well,7.8,0.04
+Corn,Black,7.07,1160.0,37.0,48.3,Vermicompost,95.2,Canal,6.7,0.43
+Millet,Peaty,5.12,1191.0,34.9,50.5,Vermicompost,208.1,Drip,1.2,0.74
+Sugarcane,Loamy,6.82,207.5,23.1,45.7,Biofertilizer,111.1,Tank,7.0,1.51
+Mustard,Red,6.08,783.3,20.9,46.1,Gypsum,72.3,Tube Well,0.7,0.14
+Mustard,Laterite,5.71,1068.7,30.5,52.4,Potash,107.4,Tube Well,8.6,0.1
+Soybean,Sandy,6.28,822.9,15.6,43.9,Gypsum,107.4,Rain-fed,4.0,0.16
+Cotton,Clay,6.87,893.7,30.2,73.5,Biofertilizer,207.0,Canal,7.2,0.41
+Cotton,Sandy,6.93,223.7,19.9,20.5,Urea,168.9,Rain-fed,9.0,0.04
+Mustard,Sandy,5.87,1405.1,16.5,85.4,Phosphate Rock,100.9,Flood,1.0,0.18
+Mustard,Alluvial,6.97,533.8,22.1,41.5,NPK,204.7,Tube Well,5.4,0.17
+Tea,Laterite,5.12,993.4,32.9,39.1,DAP,115.1,Well,1.2,0.35
+Rice,Peaty,3.86,1085.5,19.5,56.8,Gypsum,183.1,Drip,1.1,1.2
+Corn,Sandy,6.35,533.5,39.1,53.8,NPK,205.4,Sprinkler,5.5,0.58
+Mustard,Loamy,6.07,1023.1,38.8,62.1,Potash,208.4,Tank,8.8,0.17
+Pulses,Black,6.73,475.7,30.3,48.8,Potash,213.2,Tube Well,9.0,0.08
+Pulses,Laterite,5.21,507.9,34.5,39.2,Gypsum,209.2,Tube Well,4.2,0.12
+Wheat,Saline,9.0,324.2,30.6,51.6,DAP,154.9,Furrow,1.7,0.23
+Sugarcane,Clay,7.11,1321.6,20.4,26.7,DAP,25.4,Canal,6.4,1.29
+Rice,Black,7.11,910.7,20.8,47.4,Gypsum,156.7,Flood,5.0,0.7
+Sugarcane,Alluvial,7.98,377.4,32.4,48.3,Urea,118.5,Rain-fed,7.2,2.81
+Wheat,Loamy,7.04,1488.6,18.2,27.3,Potash,186.6,Rain-fed,5.8,0.58
+Pulses,Red,5.91,303.2,17.1,82.6,Compost,64.1,Tube Well,3.2,0.02
+Pulses,Saline,8.34,661.5,16.7,56.3,NPK,35.6,Flood,8.0,0.02
+Corn,Black,6.73,902.0,37.0,65.6,Biofertilizer,142.6,Canal,3.2,0.89
+Tea,Clay,6.5,1070.3,39.9,66.3,Gypsum,148.3,Tank,7.3,0.26
+Corn,Clay,6.7,278.2,29.1,87.0,Gypsum,60.3,Pivot,6.9,0.07
+Mustard,Loamy,6.3,896.6,17.4,51.5,Urea,193.9,Well,3.5,0.33
+Sugarcane,Peaty,4.83,1234.1,38.2,36.4,NPK,111.8,Sprinkler,1.5,9.08
+Mustard,Laterite,6.48,1405.1,28.5,78.9,Biofertilizer,139.8,Pivot,6.2,0.18
+Cotton,Sandy,5.63,1181.9,18.2,77.8,Gypsum,199.9,Sprinkler,7.1,0.32
+Cotton,Sandy,5.55,594.1,21.6,45.2,Biofertilizer,40.2,Rain-fed,9.4,0.03
+Tea,Loamy,6.83,597.2,24.9,51.3,Vermicompost,158.1,Drip,5.2,0.3
+Pulses,Loamy,7.38,846.1,39.8,79.6,Urea,68.0,Tank,9.3,0.03
+Wheat,Saline,8.17,1262.7,24.5,81.5,Gypsum,219.7,Pivot,8.1,0.54
+Cotton,Saline,9.19,596.1,17.0,48.2,Potash,59.9,Furrow,6.9,0.06
+Cotton,Saline,8.52,1468.3,31.0,77.6,Vermicompost,50.5,Flood,8.6,0.08
+Rice,Alluvial,7.85,833.2,30.2,73.5,Vermicompost,60.2,Well,5.0,0.26
+Wheat,Saline,8.6,390.3,24.2,24.8,Potash,25.9,Flood,1.4,0.04
+Rice,Loamy,7.44,914.4,39.1,50.3,Potash,91.7,Canal,5.1,0.37
+Millet,Peaty,4.38,337.4,31.0,35.1,Ammonium Sulphate,162.5,Pivot,6.5,0.1
+Corn,Loamy,6.23,279.8,34.5,52.2,Gypsum,33.4,Pivot,9.9,0.03
+Millet,Black,6.56,1103.5,39.6,36.7,Gypsum,52.7,Sprinkler,1.2,0.15
+Corn,Clay,6.45,331.4,32.3,24.4,Phosphate Rock,137.2,Tube Well,10.0,0.1
+Millet,Black,7.31,999.8,22.7,63.7,Phosphate Rock,141.2,Drip,4.3,0.4
+Sugarcane,Peaty,3.76,1352.6,26.2,33.6,DAP,104.6,Well,4.1,7.53
+Millet,Loamy,7.24,1153.7,34.2,20.8,Biofertilizer,115.7,Canal,4.8,0.21
+Millet,Black,6.52,537.8,34.0,29.6,Compost,143.1,Well,2.2,0.21
+Wheat,Saline,8.02,513.6,39.4,76.1,Ammonium Sulphate,240.7,Rain-fed,4.9,0.32
+Tea,Clay,6.16,912.3,26.4,79.1,DAP,42.6,Well,4.9,0.11
+Sugarcane,Sandy,5.73,622.1,33.4,53.3,DAP,106.5,Flood,3.9,6.35
+Wheat,Alluvial,6.92,1220.5,37.3,86.9,Vermicompost,201.0,Well,3.2,0.6
+Rice,Black,7.19,768.9,21.4,78.9,Compost,28.8,Tube Well,9.0,0.06
+Corn,Sandy,6.19,1028.4,31.5,82.7,Gypsum,166.4,Rain-fed,6.1,0.81
+Soybean,Sandy,5.6,873.9,18.8,71.6,Biofertilizer,137.8,Flood,6.8,0.18
+Pulses,Black,6.54,310.2,32.9,25.0,Gypsum,36.4,Tank,0.1,0.02
+Pulses,Loamy,7.43,1158.8,23.8,40.8,Urea,100.4,Rain-fed,7.7,0.09
+Cotton,Silty,6.99,440.8,19.4,26.9,Gypsum,171.9,Furrow,7.6,0.1
+Millet,Black,6.77,227.2,17.1,87.8,Potash,88.0,Tube Well,7.7,0.03
+Millet,Alluvial,7.25,696.5,20.1,28.5,Phosphate Rock,161.5,Pivot,7.7,0.15
+Cotton,Saline,8.97,889.4,16.0,87.8,Urea,203.7,Drip,2.9,0.34
+Millet,Clay,7.47,982.4,29.6,72.4,NPK,206.7,Tank,6.6,0.48
+Cotton,Black,6.63,639.7,38.2,35.7,Ammonium Sulphate,105.6,Furrow,4.3,0.15
+Tea,Clay,6.66,996.8,38.6,36.8,Compost,47.9,Rain-fed,2.0,0.12
+Corn,Saline,9.33,1039.6,22.1,77.1,Urea,218.1,Pivot,8.5,0.75
+Corn,Red,6.88,527.9,33.9,52.2,Ammonium Sulphate,213.7,Pivot,7.3,0.54
+Wheat,Laterite,6.05,1053.0,19.4,58.2,Compost,246.5,Tank,9.4,0.71
+Millet,Alluvial,6.09,414.3,18.3,70.8,NPK,208.1,Pivot,2.1,0.25
+Wheat,Red,6.26,1292.9,33.3,58.0,Phosphate Rock,155.8,Tube Well,5.1,0.59
+Rice,Black,6.8,934.5,32.2,81.1,Gypsum,166.3,Well,7.6,0.55
+Millet,Peaty,3.82,800.0,15.2,37.3,Biofertilizer,187.1,Sprinkler,9.9,0.12
+Mustard,Peaty,3.7,721.9,35.0,34.3,Compost,147.7,Tank,7.3,0.08
+Wheat,Peaty,4.73,444.4,23.9,74.9,Vermicompost,147.5,Well,0.1,0.38
+Wheat,Alluvial,7.52,245.9,33.6,34.2,Gypsum,240.4,Canal,3.7,0.18
+Pulses,Black,6.83,393.6,22.6,81.4,Gypsum,249.2,Well,3.7,0.13
+Rice,Black,6.95,1138.7,37.2,61.5,Potash,110.1,Tank,4.1,0.64
+Corn,Black,7.2,204.2,30.5,44.9,NPK,202.7,Pivot,0.9,0.35
+Tea,Saline,8.88,825.3,31.1,24.5,Ammonium Sulphate,153.4,Rain-fed,5.6,0.21
+Pulses,Saline,8.84,984.5,31.9,76.3,Ammonium Sulphate,82.1,Pivot,8.3,0.06
+Mustard,Peaty,4.5,300.2,16.5,43.4,Biofertilizer,200.5,Canal,7.1,0.06
+Pulses,Silty,7.18,872.4,26.0,30.3,Compost,95.5,Canal,4.3,0.1
+Millet,Silty,6.13,486.8,30.0,71.5,Phosphate Rock,249.6,Canal,9.3,0.2
+Rice,Laterite,5.79,747.6,30.9,75.0,Phosphate Rock,47.2,Rain-fed,4.1,0.2
+Sugarcane,Laterite,6.18,699.0,29.3,61.1,NPK,62.4,Well,3.6,5.09
+Rice,Black,6.83,234.1,15.6,78.2,DAP,82.8,Sprinkler,5.2,0.08
+Pulses,Black,6.8,1422.9,21.5,50.1,Potash,220.7,Flood,8.4,0.19
+Soybean,Alluvial,6.37,1243.4,26.5,53.8,Biofertilizer,50.7,Tube Well,0.8,0.18
+Soybean,Laterite,5.96,845.4,25.9,71.1,DAP,196.1,Canal,1.6,0.5
+Millet,Sandy,6.42,376.0,33.8,66.0,Urea,240.0,Pivot,0.7,0.38
+Tea,Loamy,6.09,566.8,21.5,37.3,Potash,228.4,Sprinkler,2.5,0.48
+Tea,Peaty,4.04,1187.2,26.2,74.4,Compost,35.0,Flood,4.9,0.09
+Mustard,Clay,6.05,281.4,37.7,29.7,DAP,142.5,Rain-fed,4.1,0.04
+Soybean,Laterite,5.19,1369.8,15.5,66.5,DAP,241.6,Pivot,5.6,0.4
+Tea,Clay,7.41,267.9,25.5,38.2,Phosphate Rock,188.1,Tube Well,9.8,0.07
+Tea,Saline,8.38,1050.4,20.0,59.6,Ammonium Sulphate,126.7,Drip,9.7,0.25
+Tea,Loamy,6.91,654.4,17.9,30.6,Urea,71.8,Flood,2.5,0.16
+Sugarcane,Loamy,7.28,929.6,28.1,28.0,Potash,217.8,Rain-fed,7.2,11.11
+Wheat,Red,5.6,1120.2,28.6,25.7,NPK,125.4,Tank,4.8,0.36
+Pulses,Black,6.67,1429.4,36.2,66.8,NPK,126.3,Drip,4.1,0.17
+Rice,Peaty,4.8,909.1,16.6,55.9,Compost,205.5,Canal,4.6,0.89
+Pulses,Silty,6.08,1222.2,20.0,38.1,Potash,57.9,Flood,3.3,0.07
+Millet,Loamy,7.14,875.2,20.1,81.4,Potash,222.3,Tank,8.7,0.25
+Tea,Black,6.74,786.6,39.6,74.0,Urea,26.2,Flood,0.7,0.06
+Corn,Saline,8.7,1382.0,28.5,54.8,Urea,44.3,Sprinkler,6.6,0.24
+Sugarcane,Silty,7.23,694.5,34.4,87.5,Phosphate Rock,66.9,Well,5.2,2.99
+Tea,Silty,6.43,1230.7,29.4,64.4,Phosphate Rock,203.5,Pivot,4.0,0.7
+Cotton,Peaty,5.33,892.9,18.9,68.7,DAP,202.5,Rain-fed,3.2,0.48
+Pulses,Black,7.36,1378.0,21.9,88.8,Vermicompost,52.4,Tank,2.0,0.07
+Mustard,Peaty,3.87,1362.2,31.4,30.6,Vermicompost,121.3,Drip,6.2,0.11
+Cotton,Sandy,5.63,1347.1,35.1,55.4,Biofertilizer,242.4,Drip,4.2,0.72
+Wheat,Clay,7.48,1068.3,30.9,31.6,Vermicompost,222.8,Furrow,4.3,0.68
+Corn,Loamy,6.24,216.4,29.0,56.9,Vermicompost,185.5,Rain-fed,8.9,0.18
+Rice,Alluvial,6.16,1150.9,19.7,80.1,Gypsum,208.4,Canal,5.4,0.88
+Corn,Red,6.57,608.7,26.8,77.5,Phosphate Rock,125.6,Tube Well,3.6,0.57
+Cotton,Peaty,4.49,1276.7,23.4,32.2,Ammonium Sulphate,183.8,Rain-fed,8.3,0.23
+Rice,Sandy,5.65,511.8,18.5,44.4,Urea,123.6,Canal,7.5,0.21
+Wheat,Silty,6.98,1007.2,23.8,78.9,DAP,128.4,Rain-fed,9.8,0.26
+Pulses,Loamy,6.95,364.1,31.9,42.8,DAP,177.9,Canal,0.7,0.11
+Wheat,Laterite,4.85,1312.5,20.7,78.6,NPK,84.2,Tank,6.4,0.29
+Mustard,Laterite,5.89,866.5,22.6,34.9,DAP,27.6,Canal,3.0,0.04
+Rice,Clay,6.98,1419.8,36.8,73.6,Phosphate Rock,201.3,Tank,6.6,0.79
+Pulses,Peaty,4.02,1379.4,31.8,59.2,DAP,45.5,Canal,4.5,0.06
+Sugarcane,Laterite,5.42,1323.9,28.7,46.6,Compost,244.7,Rain-fed,1.1,29.65
+Corn,Black,6.92,254.6,33.5,84.3,Ammonium Sulphate,84.4,Sprinkler,8.6,0.07
+Soybean,Peaty,4.08,1384.0,33.8,76.3,Compost,24.1,Rain-fed,9.6,0.02
+Millet,Red,6.59,596.2,35.7,39.7,Compost,220.7,Sprinkler,1.1,0.43
+Corn,Loamy,7.06,902.9,17.4,36.9,Compost,22.9,Flood,4.7,0.11
+Tea,Red,5.95,977.9,22.4,41.0,DAP,190.9,Flood,0.5,0.82
+Mustard,Silty,7.35,1307.9,31.7,61.5,Biofertilizer,225.2,Tank,1.9,0.45
+Mustard,Saline,8.12,511.4,34.9,22.4,Biofertilizer,154.0,Rain-fed,10.0,0.03
+Millet,Red,6.78,877.9,16.6,78.2,Gypsum,157.8,Sprinkler,1.1,0.38
+Mustard,Silty,6.14,1382.5,31.7,78.1,Vermicompost,222.2,Pivot,5.7,0.27
+Tea,Alluvial,7.03,759.6,22.9,50.4,Potash,198.0,Tube Well,6.0,0.45
+Rice,Loamy,7.34,776.4,30.2,64.2,Gypsum,156.1,Well,7.0,0.57
+Wheat,Alluvial,6.47,866.1,17.6,46.9,Potash,132.2,Pivot,6.5,0.43
+Rice,Black,7.45,980.8,33.6,55.4,Biofertilizer,165.8,Tank,0.7,1.27
+Soybean,Sandy,5.88,670.4,26.8,23.2,Gypsum,52.2,Tank,2.8,0.07
+Soybean,Alluvial,7.94,630.8,27.1,33.7,Gypsum,160.5,Tank,2.8,0.22
+Cotton,Laterite,4.91,871.5,15.1,20.5,Biofertilizer,70.4,Well,0.4,0.12
+Soybean,Red,5.66,640.5,35.1,60.0,Urea,137.9,Well,2.9,0.24
+Rice,Laterite,6.36,716.1,17.2,63.2,DAP,46.2,Tube Well,3.5,0.19
+Corn,Alluvial,7.01,1336.5,27.3,69.2,Compost,248.3,Well,1.3,2.37
+Corn,Laterite,5.05,712.9,25.5,48.8,Potash,228.8,Pivot,7.1,0.85
+Pulses,Sandy,6.41,602.2,35.6,86.9,Potash,208.9,Tank,0.0,0.18
+Wheat,Laterite,5.77,266.5,21.4,24.2,DAP,158.9,Rain-fed,6.9,0.11
+Rice,Peaty,3.73,699.0,26.4,45.8,Phosphate Rock,47.8,Pivot,4.2,0.17
+Sugarcane,Saline,9.13,292.3,17.0,44.8,NPK,236.6,Rain-fed,6.7,3.56
+Rice,Saline,9.02,670.5,29.8,20.7,NPK,166.3,Rain-fed,9.1,0.23
+Sugarcane,Sandy,6.42,1335.8,33.1,28.4,NPK,227.6,Tank,0.7,21.49
+Rice,Loamy,6.8,384.8,15.3,49.5,Ammonium Sulphate,87.9,Canal,4.9,0.15
+Millet,Red,6.37,256.9,18.1,59.1,Ammonium Sulphate,98.9,Sprinkler,7.3,0.05
+Millet,Loamy,6.98,1299.3,32.3,50.1,NPK,174.8,Furrow,2.8,0.6
+Millet,Silty,6.46,1225.7,26.2,75.9,Compost,209.2,Furrow,8.6,0.35
+Corn,Red,6.87,760.3,23.0,60.8,DAP,105.4,Pivot,6.0,0.53
+Rice,Peaty,4.91,1094.9,24.4,31.7,Ammonium Sulphate,119.0,Tube Well,1.4,0.67
+Wheat,Laterite,6.28,649.6,18.9,21.8,Biofertilizer,168.5,Flood,6.4,0.3
+Tea,Sandy,6.01,293.2,25.2,41.8,NPK,175.7,Flood,6.1,0.13
+Corn,Saline,8.55,483.3,39.7,51.8,NPK,178.3,Well,1.4,0.57
+Wheat,Sandy,6.23,235.8,27.6,87.5,Potash,108.4,Furrow,0.4,0.12
+Mustard,Saline,8.05,704.4,19.0,21.6,Vermicompost,193.9,Well,4.6,0.15
+Cotton,Peaty,4.08,1370.1,17.9,86.9,Compost,92.2,Pivot,8.9,0.09
+Mustard,Clay,6.9,1274.7,39.6,40.2,Potash,241.1,Tank,3.9,0.28
+Mustard,Silty,6.58,642.5,28.5,30.8,Vermicompost,147.4,Canal,5.4,0.11
+Soybean,Peaty,5.02,1283.7,26.0,41.2,Phosphate Rock,79.6,Flood,1.9,0.2
+Cotton,Saline,8.09,645.2,21.8,87.6,NPK,148.3,Pivot,3.5,0.21
+Wheat,Silty,6.87,381.0,26.1,63.8,Potash,132.4,Tube Well,4.0,0.25
+Rice,Peaty,5.49,1344.4,30.6,59.9,DAP,162.8,Pivot,2.0,1.28
+Rice,Red,6.09,251.3,26.9,58.0,Vermicompost,72.4,Well,9.6,0.06
+Soybean,Red,6.86,1138.8,28.3,80.9,Phosphate Rock,50.1,Sprinkler,7.9,0.07
+Cotton,Silty,6.19,1232.5,21.9,81.4,Potash,237.1,Drip,1.5,0.7
+Pulses,Alluvial,6.93,1475.3,27.1,80.4,Phosphate Rock,155.4,Tube Well,3.8,0.22
+Millet,Clay,6.43,464.2,34.0,47.1,Phosphate Rock,137.6,Sprinkler,4.9,0.17
+Millet,Clay,6.87,1325.3,39.5,48.5,Urea,210.3,Rain-fed,7.6,0.37
+Rice,Laterite,5.65,1442.9,20.0,27.6,NPK,216.4,Flood,4.4,0.84
+Wheat,Loamy,7.27,1361.0,16.6,81.8,Gypsum,123.1,Flood,5.1,0.46
+Mustard,Silty,6.94,1404.3,15.5,53.4,Biofertilizer,178.2,Drip,7.2,0.22
+Corn,Peaty,4.89,374.8,22.5,45.1,Biofertilizer,205.0,Tube Well,2.8,0.55
+Pulses,Black,6.71,1444.7,15.2,89.8,Vermicompost,175.7,Furrow,8.3,0.1
+Sugarcane,Black,6.79,218.6,33.4,78.4,Urea,190.3,Furrow,1.4,4.38
+Pulses,Saline,9.13,1199.6,31.5,73.6,Gypsum,214.6,Sprinkler,6.1,0.21
+Rice,Silty,6.13,833.9,16.9,48.5,Biofertilizer,113.6,Tube Well,0.7,0.62
+Wheat,Peaty,4.2,344.3,35.2,86.3,Biofertilizer,36.6,Furrow,9.6,0.02
+Corn,Loamy,6.78,589.4,16.9,55.0,Phosphate Rock,202.7,Drip,7.1,0.59
+Tea,Laterite,4.6,294.8,25.1,40.7,Compost,73.4,Tank,2.8,0.07
+Pulses,Red,6.71,1408.0,25.1,83.4,DAP,93.9,Tube Well,4.8,0.11
+Millet,Black,6.73,1032.6,39.5,62.2,Ammonium Sulphate,102.3,Tube Well,6.5,0.23
+Soybean,Peaty,3.75,1355.3,27.6,51.5,Ammonium Sulphate,154.7,Drip,6.2,0.29
+Millet,Loamy,6.11,1087.4,21.0,70.0,Urea,209.2,Rain-fed,8.0,0.36
+Rice,Laterite,5.61,876.2,18.6,74.3,Compost,82.4,Sprinkler,5.0,0.32
+Tea,Laterite,5.07,374.0,30.7,23.8,NPK,192.2,Drip,3.2,0.16
+Millet,Peaty,3.5,864.5,16.2,39.3,Potash,182.6,Flood,0.6,0.37
+Mustard,Silty,7.26,205.0,21.2,71.9,NPK,92.7,Flood,1.0,0.04
+Rice,Silty,6.54,551.5,36.1,41.9,Urea,201.5,Pivot,8.9,0.31
+Cotton,Alluvial,6.87,1382.9,24.4,87.5,Compost,40.5,Drip,6.9,0.07
+Millet,Loamy,6.74,703.9,30.8,69.3,Ammonium Sulphate,21.0,Canal,1.7,0.06
+Soybean,Silty,7.07,1066.3,39.2,73.3,Vermicompost,238.7,Drip,7.0,0.34
+Cotton,Loamy,6.45,337.0,34.5,65.1,Potash,31.1,Drip,3.6,0.03
+Millet,Loamy,7.44,850.5,25.8,52.0,DAP,68.0,Rain-fed,3.7,0.18
+Pulses,Sandy,6.05,268.1,34.2,49.2,Gypsum,209.1,Canal,8.5,0.04
+Millet,Red,5.82,1054.6,26.8,81.6,Gypsum,69.6,Well,6.8,0.14
+Millet,Peaty,4.72,583.9,18.4,65.6,Vermicompost,189.9,Sprinkler,3.2,0.29
+Pulses,Black,7.14,713.7,32.8,33.9,Phosphate Rock,224.7,Tank,2.9,0.2
+Corn,Peaty,4.24,275.5,17.8,56.1,Vermicompost,81.5,Rain-fed,8.4,0.09
+Rice,Black,6.51,692.8,23.4,21.4,Potash,48.6,Pivot,4.1,0.14
+Sugarcane,Silty,6.74,725.6,28.3,61.7,Biofertilizer,22.3,Canal,4.6,1.75
+Corn,Silty,7.45,874.7,31.9,41.8,Potash,198.0,Well,7.7,0.7
+Wheat,Laterite,5.54,1468.8,18.1,21.2,Biofertilizer,197.1,Canal,8.1,0.41
+Sugarcane,Alluvial,6.24,545.3,15.4,40.5,DAP,197.8,Canal,5.2,6.78
+Millet,Peaty,4.2,683.3,15.0,41.0,NPK,168.7,Drip,9.7,0.1
+Corn,Saline,9.27,230.7,37.5,74.8,Gypsum,199.5,Drip,4.6,0.22
+Corn,Black,6.9,593.8,16.6,36.0,Compost,76.7,Rain-fed,4.8,0.23
+Millet,Sandy,6.62,816.0,16.4,87.0,Biofertilizer,236.8,Drip,7.9,0.24
+Tea,Red,6.99,907.8,39.1,25.3,Gypsum,104.1,Rain-fed,2.3,0.19
+Millet,Silty,6.29,383.0,30.6,74.7,DAP,153.0,Tank,1.5,0.22
+Corn,Peaty,5.12,1026.7,24.7,67.2,Potash,79.8,Canal,3.5,0.63
+Millet,Loamy,7.38,577.7,26.7,82.3,Compost,182.8,Sprinkler,0.6,0.36
+Wheat,Red,5.72,210.2,30.8,51.3,Gypsum,50.9,Tube Well,9.6,0.02
+Pulses,Peaty,4.56,514.5,27.5,67.6,DAP,37.5,Pivot,2.7,0.03
+Sugarcane,Silty,7.21,797.6,28.7,50.3,Compost,30.1,Tank,1.7,2.96
+Sugarcane,Silty,6.67,471.9,16.2,79.1,Compost,245.7,Sprinkler,7.9,5.44
+Corn,Black,7.35,514.6,39.0,33.8,Gypsum,238.8,Flood,9.9,0.27
+Mustard,Black,7.21,1475.5,29.2,38.2,Potash,120.5,Rain-fed,5.9,0.14
+Rice,Peaty,3.65,1009.0,39.5,33.3,Ammonium Sulphate,202.3,Pivot,9.1,0.39
+Sugarcane,Red,6.92,1448.2,28.0,88.4,NPK,194.2,Rain-fed,1.6,19.69
+Soybean,Clay,6.72,1133.8,21.2,64.8,DAP,173.3,Furrow,1.6,0.51
+Corn,Clay,6.85,1203.1,27.5,20.8,Gypsum,22.1,Drip,3.6,0.12
+Millet,Peaty,5.35,497.3,30.9,35.5,Biofertilizer,94.0,Rain-fed,8.5,0.07
+Mustard,Peaty,4.96,324.0,25.7,22.0,NPK,130.6,Tank,6.6,0.04
+Rice,Black,6.62,575.6,24.9,84.4,Vermicompost,248.4,Canal,0.4,0.99
+Mustard,Peaty,5.02,683.2,24.8,72.8,Phosphate Rock,231.2,Canal,9.5,0.13
+Tea,Black,7.08,664.3,34.7,37.6,NPK,149.7,Rain-fed,3.6,0.24
+Rice,Silty,6.98,512.5,19.8,84.3,Gypsum,43.4,Tube Well,5.1,0.09
+Millet,Red,5.83,250.6,15.9,32.3,Ammonium Sulphate,219.4,Tank,2.8,0.11
+Wheat,Black,7.45,956.1,25.9,60.6,Ammonium Sulphate,138.8,Flood,7.6,0.44
+Cotton,Laterite,5.06,659.0,37.4,86.3,Ammonium Sulphate,225.3,Pivot,4.2,0.32
+Rice,Loamy,7.17,819.2,27.4,34.3,Compost,156.0,Tube Well,1.9,0.8
+Sugarcane,Red,6.0,1311.5,20.2,25.0,Vermicompost,35.9,Tank,9.4,1.16
+Soybean,Black,7.01,732.2,35.3,78.5,Ammonium Sulphate,96.4,Flood,6.9,0.1
+Tea,Saline,9.16,1051.0,18.8,81.3,NPK,144.0,Flood,2.8,0.47
+Tea,Saline,8.64,248.8,18.2,73.6,Potash,20.0,Tank,4.2,0.02
+Wheat,Alluvial,7.05,271.0,39.3,35.8,DAP,90.0,Drip,3.0,0.07
+Tea,Loamy,6.35,201.9,33.2,87.7,Compost,71.6,Tank,6.6,0.03
+Pulses,Saline,9.11,1303.0,25.6,41.2,Urea,94.8,Well,7.1,0.08
+Soybean,Loamy,7.23,436.1,24.3,83.1,Vermicompost,205.5,Well,9.8,0.09
+Cotton,Sandy,6.63,711.2,29.8,66.3,Vermicompost,38.0,Well,5.4,0.08
+Rice,Alluvial,7.42,417.5,34.5,60.9,NPK,239.0,Well,0.4,0.81
+Pulses,Silty,6.4,982.0,22.4,70.0,Gypsum,194.6,Furrow,1.0,0.35
+Millet,Saline,8.77,861.6,24.2,85.3,NPK,210.3,Rain-fed,7.0,0.29
+Millet,Laterite,5.93,800.2,38.0,68.6,Phosphate Rock,187.7,Flood,8.6,0.24
+Millet,Peaty,4.05,1249.2,19.9,44.2,Ammonium Sulphate,97.2,Sprinkler,9.8,0.1
+Millet,Clay,7.28,1111.5,33.2,59.3,Gypsum,237.8,Sprinkler,5.0,0.72
+Sugarcane,Silty,6.57,411.9,34.7,71.4,Compost,108.4,Flood,0.3,5.42
+Rice,Alluvial,7.68,214.8,32.6,87.9,Vermicompost,120.7,Canal,2.3,0.14
+Tea,Sandy,6.56,1262.3,28.7,87.7,Compost,31.9,Flood,5.0,0.08
+Millet,Saline,9.08,1321.4,19.5,76.0,Potash,147.1,Furrow,4.0,0.32
+Corn,Silty,6.2,1324.9,18.9,41.7,Ammonium Sulphate,86.7,Well,8.7,0.31
+Mustard,Loamy,7.01,1235.7,21.3,63.7,Gypsum,151.5,Drip,8.3,0.19
+Rice,Sandy,6.86,215.8,31.9,23.6,Ammonium Sulphate,146.2,Well,2.9,0.15
+Cotton,Clay,6.46,658.8,30.5,43.4,Biofertilizer,188.5,Rain-fed,4.0,0.38
+Tea,Silty,6.1,1218.9,22.1,50.3,Vermicompost,177.7,Tube Well,3.3,0.71
+Wheat,Black,6.56,686.1,38.6,64.9,Phosphate Rock,174.4,Flood,6.3,0.33
+Sugarcane,Laterite,4.9,743.8,33.8,27.1,Phosphate Rock,83.9,Rain-fed,2.8,4.48
+Wheat,Sandy,6.15,1474.5,16.7,56.3,Urea,61.3,Tank,9.7,0.15
+Soybean,Clay,6.17,724.7,33.4,69.3,Potash,117.2,Tube Well,3.5,0.21
+Sugarcane,Black,6.9,543.6,20.1,53.8,Phosphate Rock,81.8,Tube Well,2.9,4.49
+Mustard,Peaty,4.81,1459.1,30.1,25.4,Vermicompost,37.4,Tank,9.5,0.02
+Tea,Black,6.8,319.7,30.0,63.7,NPK,169.2,Sprinkler,2.7,0.2
+Pulses,Laterite,4.53,1454.5,21.3,67.3,Potash,182.5,Tube Well,6.1,0.19
+Millet,Red,5.97,552.4,29.9,80.6,Compost,237.7,Tank,1.1,0.47
+Soybean,Sandy,5.73,1428.2,33.4,81.8,Ammonium Sulphate,66.6,Drip,5.9,0.11
+Wheat,Alluvial,7.4,1084.1,25.2,21.1,NPK,154.1,Rain-fed,2.5,0.54
+Mustard,Peaty,4.4,1444.9,25.0,78.8,Gypsum,63.4,Flood,6.7,0.07
+Tea,Peaty,5.45,332.5,15.2,50.4,NPK,41.3,Rain-fed,7.5,0.03
+Tea,Laterite,6.33,764.2,21.5,50.4,NPK,186.4,Canal,0.1,0.75
+Tea,Loamy,6.88,997.3,30.9,36.9,Biofertilizer,184.2,Rain-fed,0.9,0.62
+Soybean,Peaty,3.9,1340.7,33.5,21.0,Ammonium Sulphate,77.1,Well,2.1,0.13
+Tea,Loamy,6.41,521.8,16.6,52.1,Gypsum,188.5,Drip,6.1,0.3
+Millet,Laterite,5.85,305.5,38.8,78.7,DAP,205.2,Canal,8.2,0.09
+Tea,Loamy,7.4,907.5,20.0,63.2,Urea,190.9,Tank,7.4,0.49
+Mustard,Loamy,6.78,289.0,24.3,84.5,Biofertilizer,154.4,Tank,5.4,0.06
+Cotton,Alluvial,6.54,679.0,37.4,66.7,Biofertilizer,201.1,Well,4.5,0.38
+Corn,Peaty,4.76,522.9,32.6,49.9,Biofertilizer,121.8,Canal,6.5,0.31
+Corn,Clay,7.4,283.2,35.6,40.5,Urea,122.1,Tank,0.2,0.26
+Rice,Clay,6.45,853.4,16.4,54.4,Urea,233.2,Well,1.1,1.35
+Millet,Sandy,6.65,732.6,31.4,38.2,NPK,56.7,Canal,1.6,0.14
+Cotton,Sandy,5.61,441.3,31.6,81.7,Ammonium Sulphate,207.2,Tank,6.9,0.18
+Cotton,Peaty,3.72,575.9,22.7,37.5,Potash,138.5,Well,5.4,0.15
+Soybean,Sandy,6.04,659.9,35.7,75.3,Potash,90.8,Flood,9.1,0.07
+Mustard,Peaty,5.41,624.8,23.9,55.4,Potash,236.5,Tube Well,8.8,0.16
+Millet,Loamy,6.15,710.5,28.8,55.2,Biofertilizer,64.6,Well,8.6,0.09
+Cotton,Clay,7.02,1289.3,36.5,72.4,Vermicompost,121.0,Tube Well,6.1,0.27
+Sugarcane,Clay,6.24,1075.7,19.5,68.6,Vermicompost,72.8,Pivot,1.2,8.12
+Cotton,Silty,6.25,202.6,33.0,71.3,Potash,138.4,Well,1.6,0.1
+Millet,Peaty,3.67,224.9,19.1,82.4,Vermicompost,75.6,Pivot,3.5,0.03
+Rice,Saline,8.16,489.1,28.0,62.5,Ammonium Sulphate,76.4,Canal,0.6,0.32
+Pulses,Laterite,5.28,504.5,20.5,87.2,NPK,161.7,Pivot,5.6,0.07
+Wheat,Loamy,6.62,757.6,28.5,68.8,DAP,181.5,Rain-fed,1.7,0.74
+Mustard,Loamy,6.75,735.5,36.8,64.2,Gypsum,142.5,Furrow,1.2,0.19
+Cotton,Peaty,4.71,352.4,23.4,30.0,Vermicompost,179.2,Tube Well,2.1,0.15
+Sugarcane,Red,6.09,1364.4,20.1,55.5,DAP,116.4,Tank,0.2,14.64
+Tea,Clay,7.19,289.8,26.9,59.2,Compost,164.5,Drip,6.9,0.13
+Soybean,Clay,6.38,213.0,33.1,57.5,Compost,212.3,Drip,8.2,0.07
+Rice,Sandy,6.76,830.6,23.3,75.4,Potash,123.8,Well,1.8,0.69
+Rice,Red,6.78,1347.3,26.7,25.3,Urea,109.2,Tube Well,8.0,0.32
+Corn,Sandy,6.85,464.5,16.7,81.4,Gypsum,109.6,Well,5.4,0.25
+Cotton,Loamy,7.45,286.5,31.2,25.2,Potash,106.4,Pivot,8.0,0.04
+Wheat,Black,6.93,1496.3,29.0,42.5,Biofertilizer,70.6,Furrow,3.5,0.29
+Soybean,Alluvial,6.75,289.3,24.2,52.5,NPK,186.2,Canal,6.6,0.1
+Corn,Alluvial,7.42,210.9,20.4,66.3,Phosphate Rock,131.3,Well,0.1,0.27
+Corn,Loamy,7.21,1204.7,28.7,24.7,Urea,196.3,Drip,5.8,0.86
+Sugarcane,Saline,9.17,1177.3,35.1,56.3,Biofertilizer,52.3,Sprinkler,6.7,3.35
+Millet,Loamy,6.93,1164.9,19.2,33.6,Gypsum,224.8,Tube Well,7.5,0.32
+Soybean,Silty,7.36,1186.3,29.9,65.8,NPK,224.5,Tube Well,5.8,0.48
+Mustard,Loamy,6.95,403.4,26.8,70.1,Compost,82.3,Sprinkler,2.0,0.07
+Millet,Red,5.97,514.0,20.4,49.7,Gypsum,228.8,Pivot,5.1,0.28
+Corn,Alluvial,6.38,300.1,32.4,46.8,Potash,209.0,Pivot,6.6,0.32
+Tea,Clay,7.19,553.5,32.3,38.5,NPK,236.0,Tank,6.4,0.26
+Pulses,Sandy,5.99,550.4,19.8,68.6,Ammonium Sulphate,70.3,Rain-fed,6.0,0.04
+Rice,Sandy,5.9,1060.6,35.4,74.5,DAP,195.0,Flood,1.9,1.22
+Corn,Silty,6.13,1108.6,24.2,50.3,Potash,27.2,Furrow,2.6,0.23
+Wheat,Loamy,6.05,1342.9,21.1,59.0,Phosphate Rock,29.0,Furrow,6.7,0.12
+Mustard,Loamy,6.48,1367.3,37.2,42.8,Potash,227.2,Pivot,10.0,0.13
+Millet,Clay,7.24,1298.3,21.2,60.4,Urea,35.5,Sprinkler,0.9,0.13
+Mustard,Loamy,7.5,624.6,33.7,76.5,NPK,217.3,Canal,10.0,0.08
+Soybean,Loamy,6.36,252.5,25.3,29.1,DAP,25.2,Pivot,3.6,0.01
+Millet,Saline,9.18,936.0,22.8,65.8,Compost,73.4,Furrow,0.1,0.24
+Corn,Silty,7.15,1010.9,34.1,22.7,NPK,212.5,Well,6.2,0.77
+Tea,Laterite,5.63,1012.0,36.6,61.1,Phosphate Rock,153.6,Tube Well,9.9,0.2
+Mustard,Peaty,5.01,775.0,32.7,47.2,Compost,72.6,Furrow,6.0,0.06
+Tea,Black,7.43,1407.9,23.5,56.9,Ammonium Sulphate,68.7,Well,10.0,0.12
+Soybean,Laterite,6.46,1044.4,35.1,70.1,DAP,156.4,Tank,0.5,0.47
+Rice,Alluvial,6.91,1077.2,31.9,46.1,Ammonium Sulphate,236.6,Tube Well,1.7,1.65
+Cotton,Saline,8.75,1098.1,32.4,65.4,Ammonium Sulphate,83.3,Flood,1.6,0.3
+Corn,Laterite,5.77,979.1,19.5,69.4,Ammonium Sulphate,124.7,Well,6.7,0.62
+Rice,Clay,7.26,420.6,15.5,74.5,Biofertilizer,160.2,Well,7.0,0.22
+Mustard,Red,6.76,1243.7,39.0,57.5,Ammonium Sulphate,132.4,Canal,4.0,0.19
+Mustard,Saline,8.23,944.4,21.9,84.5,Urea,154.1,Tube Well,5.9,0.18
+Mustard,Loamy,6.53,267.6,15.8,49.6,Urea,39.5,Canal,6.1,0.01
+Sugarcane,Alluvial,7.76,1347.8,31.5,34.8,Compost,218.5,Tank,8.9,9.38
+Rice,Alluvial,6.39,1158.7,22.2,76.2,Phosphate Rock,249.4,Rain-fed,0.3,1.82
+Rice,Peaty,5.29,1009.4,39.3,52.6,Urea,214.9,Sprinkler,0.6,1.41
+Mustard,Alluvial,6.67,287.1,39.4,77.2,Vermicompost,216.1,Canal,9.4,0.04
+Corn,Red,5.63,701.3,16.8,34.8,Phosphate Rock,72.8,Rain-fed,4.7,0.25
+Pulses,Silty,6.4,331.3,19.2,30.3,Phosphate Rock,243.8,Canal,7.6,0.06
+Rice,Peaty,5.44,771.7,22.0,75.9,NPK,95.0,Rain-fed,3.0,0.42
+Rice,Red,5.85,368.6,21.4,44.9,Ammonium Sulphate,175.0,Canal,0.6,0.45
+Soybean,Red,5.82,1251.7,18.7,44.0,Compost,218.9,Drip,1.5,0.53
+Wheat,Loamy,6.12,829.9,22.6,59.4,Gypsum,204.9,Tube Well,1.4,1.15
+Pulses,Peaty,4.66,857.2,18.6,63.7,Phosphate Rock,82.9,Furrow,4.9,0.08
+Cotton,Silty,6.12,797.5,22.7,77.6,Potash,33.1,Flood,4.2,0.07
+Sugarcane,Clay,6.69,1142.5,29.4,66.7,DAP,198.7,Drip,8.6,12.33
+Pulses,Saline,8.47,899.4,36.0,89.3,Urea,224.6,Furrow,3.7,0.19
+Cotton,Black,6.7,836.2,33.5,54.5,DAP,131.1,Tank,8.4,0.21
+Wheat,Silty,6.54,1317.7,25.2,43.0,Biofertilizer,124.4,Drip,7.6,0.37
+Cotton,Alluvial,6.25,455.3,38.8,32.3,Phosphate Rock,150.6,Well,5.8,0.13
+Cotton,Peaty,4.48,1038.2,20.7,58.7,Compost,105.6,Drip,6.6,0.22
+Corn,Peaty,3.78,942.1,19.6,39.5,Vermicompost,70.3,Furrow,1.8,0.42
+Tea,Laterite,6.15,571.4,38.2,87.9,Biofertilizer,151.4,Tank,1.4,0.21
+Millet,Clay,6.56,1237.1,24.2,26.1,Vermicompost,148.1,Flood,8.5,0.19
+Soybean,Clay,7.19,427.7,31.8,35.4,Phosphate Rock,70.2,Pivot,8.7,0.03
+Sugarcane,Alluvial,6.5,542.2,15.0,80.9,Ammonium Sulphate,202.3,Tank,6.3,6.03
+Corn,Sandy,6.63,397.7,26.5,44.6,Ammonium Sulphate,41.6,Well,4.9,0.11
+Wheat,Laterite,6.34,252.1,22.3,34.5,Phosphate Rock,74.8,Tube Well,9.1,0.04
+Millet,Sandy,6.2,806.2,34.0,30.8,Phosphate Rock,132.1,Flood,4.3,0.25
+Sugarcane,Sandy,6.4,1499.4,34.2,47.9,NPK,210.3,Tube Well,1.7,23.13
+Mustard,Clay,6.05,465.8,23.5,55.7,Compost,161.5,Pivot,9.1,0.08
+Corn,Silty,6.76,851.7,16.3,22.4,Urea,146.8,Tube Well,4.4,0.53
+Pulses,Sandy,6.76,408.9,15.6,51.4,Ammonium Sulphate,74.6,Tube Well,0.5,0.05
+Corn,Sandy,6.59,345.1,30.2,39.7,Compost,59.9,Pivot,3.8,0.14
+Cotton,Laterite,6.1,709.7,33.8,28.8,DAP,197.7,Well,2.4,0.37
+Millet,Black,7.18,935.5,38.2,47.1,Ammonium Sulphate,35.2,Furrow,0.2,0.12
+Wheat,Loamy,7.24,882.2,34.4,36.4,Phosphate Rock,99.4,Tank,0.3,0.36
+Tea,Alluvial,7.92,1068.2,38.3,38.6,DAP,160.6,Furrow,6.8,0.25
+Tea,Peaty,4.14,1302.5,38.7,81.9,Compost,190.0,Well,2.8,0.4
+Cotton,Laterite,5.06,1452.4,15.3,70.1,Vermicompost,182.4,Drip,6.2,0.32
+Cotton,Clay,7.49,605.4,23.5,25.5,DAP,121.8,Well,2.6,0.17
+Cotton,Saline,8.52,1284.9,38.4,33.0,Compost,105.7,Canal,9.3,0.11
+Cotton,Peaty,3.62,320.1,19.1,61.7,Potash,54.6,Pivot,9.7,0.02
+Pulses,Silty,6.67,852.0,21.2,53.0,Ammonium Sulphate,172.2,Rain-fed,7.5,0.15
+Sugarcane,Loamy,7.13,951.3,37.6,77.2,Potash,194.1,Tube Well,0.6,18.59
+Mustard,Silty,6.01,476.2,31.6,48.8,DAP,112.6,Well,8.8,0.05
+Millet,Clay,7.34,1381.9,22.8,68.4,Potash,82.5,Rain-fed,1.9,0.27
+Pulses,Alluvial,6.37,644.7,25.7,78.2,Biofertilizer,47.6,Furrow,7.3,0.03
+Corn,Alluvial,7.06,574.3,27.3,41.0,Vermicompost,157.1,Tube Well,4.3,0.6
+Tea,Saline,8.25,351.6,28.7,83.2,Phosphate Rock,99.1,Pivot,7.3,0.06
+Corn,Clay,6.99,1411.0,35.5,59.7,Potash,171.1,Furrow,9.0,0.65
+Pulses,Saline,8.6,624.8,15.3,77.9,Compost,204.2,Well,1.0,0.16
+Soybean,Laterite,5.65,803.2,18.0,88.6,Vermicompost,69.4,Well,0.7,0.12
+Mustard,Silty,6.89,1160.5,15.8,66.1,NPK,142.4,Rain-fed,1.0,0.33
+Corn,Red,5.76,938.4,22.4,85.7,Ammonium Sulphate,208.3,Well,9.8,0.55
+Corn,Peaty,4.02,1460.6,25.8,44.3,Urea,31.6,Tube Well,0.5,0.27
+Wheat,Black,7.19,795.3,20.7,63.0,Urea,78.2,Drip,5.8,0.29
+Pulses,Red,6.04,1270.6,35.5,53.4,Compost,100.7,Sprinkler,3.6,0.14
+Corn,Alluvial,7.61,626.6,20.2,25.9,Compost,127.3,Tube Well,4.8,0.36
+Mustard,Laterite,6.18,487.6,24.5,76.6,Urea,209.4,Tank,3.8,0.18
+Tea,Silty,6.69,594.3,38.3,28.3,Gypsum,234.8,Drip,6.8,0.2
+Wheat,Peaty,4.56,242.5,26.9,48.5,Ammonium Sulphate,57.1,Canal,6.6,0.04
+Wheat,Alluvial,7.94,930.8,32.9,24.8,Ammonium Sulphate,116.1,Pivot,1.2,0.36
+Soybean,Loamy,6.92,1420.0,31.5,25.4,Urea,101.6,Tube Well,5.5,0.16
+Pulses,Red,6.1,1283.7,35.4,62.8,DAP,105.9,Sprinkler,2.6,0.17
+Tea,Peaty,3.71,661.4,25.3,67.3,Vermicompost,171.4,Rain-fed,0.7,0.47
+Sugarcane,Sandy,6.09,436.3,18.9,77.9,DAP,29.6,Rain-fed,4.2,0.99
+Pulses,Silty,6.25,1343.1,28.9,36.2,Biofertilizer,135.6,Furrow,7.3,0.12
+Cotton,Loamy,7.44,486.6,37.2,85.4,DAP,230.8,Drip,6.4,0.2
+Rice,Sandy,6.44,724.2,33.8,57.2,Phosphate Rock,175.8,Canal,4.3,0.79
+Soybean,Silty,7.1,1271.8,18.7,78.3,Urea,144.3,Drip,8.4,0.17
+Corn,Black,6.93,692.8,37.9,37.6,Gypsum,214.2,Canal,4.8,0.71
+Millet,Saline,8.77,601.0,29.3,42.8,DAP,29.0,Tube Well,2.7,0.05
+Wheat,Clay,6.01,1471.9,39.1,47.7,Compost,187.5,Tank,3.5,0.62
+Sugarcane,Peaty,4.84,1247.1,38.7,48.0,Biofertilizer,200.2,Drip,2.7,16.86
+Corn,Laterite,6.48,233.5,30.1,66.2,Urea,178.3,Furrow,1.2,0.4
+Tea,Red,6.91,435.5,30.6,35.6,Phosphate Rock,90.7,Sprinkler,5.5,0.09
+Sugarcane,Red,6.13,408.3,19.3,49.3,Biofertilizer,194.2,Furrow,9.0,3.72
+Tea,Sandy,5.63,711.0,17.5,21.2,Ammonium Sulphate,172.2,Rain-fed,6.0,0.25
+Millet,Alluvial,6.33,504.0,15.6,78.4,DAP,244.2,Canal,1.4,0.33
+Cotton,Black,6.73,1328.9,38.2,49.4,Potash,31.6,Tank,0.4,0.11
+Tea,Saline,8.86,710.8,15.7,60.8,Phosphate Rock,22.6,Rain-fed,7.9,0.04
+Wheat,Loamy,6.46,252.3,29.7,47.8,Gypsum,244.0,Well,5.4,0.23
+Cotton,Laterite,5.05,1122.3,21.8,83.3,Ammonium Sulphate,106.2,Canal,5.5,0.2
+Pulses,Red,5.58,754.0,35.8,76.4,Biofertilizer,71.6,Canal,2.3,0.07
+Rice,Saline,9.23,1409.5,17.4,51.5,Vermicompost,97.6,Furrow,8.7,0.26
+Rice,Black,6.58,474.5,33.8,23.6,Vermicompost,133.3,Flood,4.4,0.25
+Pulses,Red,6.0,712.9,28.2,31.3,Phosphate Rock,151.6,Rain-fed,8.1,0.08
+Millet,Black,7.26,400.1,18.7,38.8,DAP,103.0,Drip,4.1,0.09
+Sugarcane,Silty,7.02,273.7,15.9,47.4,Potash,180.3,Pivot,1.9,4.5
+Rice,Red,6.46,537.8,37.2,82.7,DAP,88.4,Flood,2.3,0.26
+Pulses,Silty,6.62,512.7,31.8,77.8,Ammonium Sulphate,174.8,Tube Well,8.2,0.07
+Soybean,Sandy,6.1,403.2,33.4,45.2,DAP,174.4,Drip,2.7,0.17
+Rice,Laterite,4.66,1490.4,18.9,89.2,Ammonium Sulphate,244.8,Sprinkler,7.9,0.62
+Tea,Saline,8.99,951.1,36.7,40.3,Potash,127.6,Canal,6.2,0.2
+Wheat,Loamy,6.62,755.7,23.3,59.5,Phosphate Rock,215.6,Canal,2.0,1.06
+Rice,Peaty,5.37,1095.8,35.6,58.9,Compost,199.3,Tank,0.2,1.57
+Corn,Loamy,7.23,252.2,37.2,89.4,Vermicompost,87.6,Pivot,2.1,0.12
+Mustard,Red,6.65,528.9,36.6,27.2,DAP,49.0,Flood,9.8,0.01
+Pulses,Loamy,7.01,1301.0,23.1,67.4,Phosphate Rock,156.7,Pivot,6.0,0.19
+Mustard,Black,7.18,948.0,25.7,39.3,Potash,196.8,Pivot,2.3,0.34
+Cotton,Silty,7.04,503.3,30.6,72.3,Biofertilizer,70.3,Tank,0.6,0.14
+Cotton,Silty,6.2,987.8,36.2,23.1,DAP,188.9,Flood,3.4,0.4
+Sugarcane,Alluvial,6.96,1407.5,23.3,52.6,Phosphate Rock,23.1,Rain-fed,0.8,2.9
+Tea,Sandy,5.89,236.2,30.8,49.8,Potash,146.1,Well,1.7,0.13
+Millet,Sandy,5.94,1063.0,39.1,23.5,Biofertilizer,224.8,Flood,5.8,0.35
+Sugarcane,Laterite,5.63,850.4,16.7,26.3,Biofertilizer,158.2,Furrow,3.4,8.27
+Mustard,Laterite,6.33,728.6,18.6,70.0,NPK,87.5,Canal,5.3,0.1
+Millet,Loamy,7.05,1370.3,34.8,67.3,Gypsum,176.3,Tank,9.5,0.27
+Cotton,Laterite,5.09,201.4,21.8,35.3,Phosphate Rock,172.2,Pivot,6.3,0.06
+Pulses,Laterite,5.69,221.1,33.2,42.6,DAP,173.0,Tank,5.6,0.04
+Soybean,Alluvial,6.69,374.9,17.4,78.2,Gypsum,231.2,Furrow,6.5,0.13
+Mustard,Loamy,6.16,722.6,33.2,74.6,DAP,47.2,Canal,0.0,0.07
+Mustard,Red,6.57,663.6,21.4,20.9,Vermicompost,144.3,Furrow,8.5,0.08
+Sugarcane,Red,6.94,935.5,27.9,26.0,Phosphate Rock,146.2,Canal,3.8,10.65
+Rice,Silty,6.91,705.3,21.0,26.6,Biofertilizer,92.4,Well,1.0,0.35
+Tea,Sandy,5.77,1483.5,26.1,57.2,Ammonium Sulphate,220.9,Tube Well,10.0,0.37
+Pulses,Peaty,4.67,1256.2,23.2,41.4,Urea,112.6,Rain-fed,6.7,0.1
+Soybean,Saline,9.02,609.8,18.3,64.3,DAP,49.5,Sprinkler,5.8,0.05
+Cotton,Laterite,5.89,1110.8,33.8,81.1,NPK,135.0,Tank,7.3,0.25
+Wheat,Saline,8.93,442.6,15.6,39.9,Phosphate Rock,121.9,Rain-fed,6.2,0.16
+Pulses,Black,7.35,455.1,18.1,87.4,Urea,44.9,Sprinkler,4.8,0.02
+Sugarcane,Clay,6.88,903.8,17.2,24.0,Ammonium Sulphate,44.3,Tube Well,5.9,1.94
+Soybean,Saline,8.82,503.9,30.9,77.4,Biofertilizer,29.6,Furrow,5.0,0.03
+Mustard,Laterite,5.88,528.0,22.7,63.0,Phosphate Rock,226.5,Well,8.1,0.15
+Wheat,Silty,6.87,1149.3,24.1,64.9,DAP,127.2,Pivot,1.9,0.77
+Pulses,Black,7.2,923.4,24.0,83.8,DAP,24.8,Flood,3.2,0.03
+Millet,Loamy,6.09,1196.5,32.6,43.2,Potash,175.4,Well,4.0,0.5
+Cotton,Peaty,5.01,790.4,25.3,85.4,Gypsum,77.7,Rain-fed,1.2,0.18
+Mustard,Black,7.08,1460.1,24.4,24.3,Gypsum,98.0,Well,5.1,0.12
+Millet,Black,6.66,1055.5,39.9,51.6,Vermicompost,101.6,Drip,4.0,0.27
+Rice,Alluvial,6.23,1348.3,25.4,47.1,Potash,171.7,Sprinkler,4.4,1.0
+Corn,Clay,6.97,279.9,35.3,85.8,Ammonium Sulphate,169.2,Flood,9.5,0.12
+Soybean,Red,5.73,820.6,30.0,60.7,Potash,112.3,Tube Well,3.4,0.26
+Corn,Red,5.69,709.3,19.1,71.4,Phosphate Rock,68.0,Canal,0.6,0.41
+Wheat,Saline,8.83,973.8,36.8,60.4,Compost,99.5,Well,8.0,0.21
+Tea,Sandy,6.31,303.1,29.1,83.6,Phosphate Rock,111.2,Drip,3.0,0.1
+Tea,Black,6.64,396.9,25.8,61.7,Ammonium Sulphate,38.5,Flood,9.4,0.03
+Millet,Laterite,6.01,962.6,35.7,25.6,Compost,129.7,Well,6.3,0.21
+Rice,Loamy,7.24,1218.5,21.9,85.9,Gypsum,48.6,Tube Well,8.8,0.13
+Millet,Saline,9.46,430.3,33.1,22.8,Phosphate Rock,113.2,Tank,5.2,0.08
+Pulses,Saline,8.87,1416.7,31.8,53.7,DAP,206.2,Rain-fed,9.5,0.14
+Millet,Silty,6.03,1477.3,17.2,77.0,Biofertilizer,84.5,Flood,1.3,0.24
+Corn,Laterite,5.38,1037.1,24.5,23.8,DAP,157.9,Furrow,9.0,0.45
+Sugarcane,Black,6.88,481.2,26.1,23.4,NPK,208.7,Rain-fed,8.3,4.34
+Corn,Peaty,4.68,659.0,35.0,58.8,Phosphate Rock,210.0,Canal,6.3,0.72
+Tea,Red,6.68,978.1,25.4,87.1,Biofertilizer,144.5,Canal,6.1,0.33
+Pulses,Red,5.83,1013.3,29.3,32.9,Gypsum,33.7,Tube Well,6.0,0.03
+Corn,Peaty,5.03,880.4,20.7,66.7,NPK,38.4,Well,4.4,0.22
+Mustard,Saline,8.25,439.8,20.1,47.1,Urea,31.8,Rain-fed,4.0,0.02
+Wheat,Silty,6.77,828.3,24.6,78.7,NPK,53.4,Furrow,5.1,0.17
+Pulses,Peaty,3.62,292.5,29.3,59.6,Ammonium Sulphate,221.9,Well,5.6,0.08
+Pulses,Silty,7.44,263.3,17.5,23.1,Phosphate Rock,62.6,Well,5.4,0.01
+Mustard,Red,6.47,259.3,38.6,79.0,DAP,88.2,Tank,0.8,0.04
+Wheat,Clay,6.25,365.0,18.1,56.3,Vermicompost,76.5,Drip,3.6,0.16
+Sugarcane,Clay,7.48,1089.6,38.7,30.0,Ammonium Sulphate,107.9,Pivot,5.5,5.79
+Corn,Silty,6.12,205.4,31.8,64.9,Biofertilizer,114.5,Well,4.9,0.16
+Soybean,Peaty,4.33,231.2,23.4,32.4,DAP,42.6,Tank,9.6,0.01
+Rice,Loamy,6.9,1147.3,22.9,47.5,Ammonium Sulphate,74.5,Rain-fed,1.0,0.54
+Soybean,Alluvial,6.36,1236.8,31.9,58.3,Gypsum,129.3,Tube Well,9.2,0.18
+Cotton,Sandy,5.61,564.8,23.7,74.8,DAP,248.3,Furrow,2.4,0.42
+Sugarcane,Alluvial,7.75,1279.8,20.6,48.0,Gypsum,114.2,Pivot,9.8,4.5
+Tea,Sandy,5.77,1238.9,23.4,71.2,NPK,116.6,Tank,5.8,0.35
+Corn,Clay,7.25,1245.4,36.7,24.2,Compost,179.2,Drip,1.4,0.96
+Tea,Laterite,5.33,913.2,25.1,56.4,Ammonium Sulphate,249.2,Pivot,1.4,1.02
+Sugarcane,Loamy,7.01,714.8,18.3,31.1,Biofertilizer,238.3,Pivot,8.8,6.36
+Soybean,Black,7.41,1489.0,20.2,44.9,NPK,173.9,Canal,4.8,0.33
+Wheat,Loamy,6.63,665.2,29.8,60.3,NPK,57.1,Flood,4.7,0.17
+Cotton,Red,6.33,941.4,20.3,72.0,Potash,25.8,Furrow,3.5,0.07
+Pulses,Silty,7.17,933.1,21.5,68.6,NPK,150.5,Tank,8.0,0.13
+Sugarcane,Sandy,6.6,993.1,27.2,29.3,Phosphate Rock,80.1,Well,4.2,6.29
+Rice,Black,7.1,867.8,22.2,20.5,Phosphate Rock,134.1,Tube Well,2.9,0.49
+Sugarcane,Laterite,5.97,231.1,29.6,85.9,Gypsum,60.1,Well,4.7,1.08
+Millet,Saline,8.14,1013.4,28.8,48.5,Urea,139.9,Sprinkler,9.0,0.22
+Mustard,Laterite,4.89,229.3,36.5,60.4,DAP,224.9,Tube Well,6.0,0.06
+Pulses,Clay,7.22,758.6,33.7,83.9,Phosphate Rock,151.6,Furrow,1.8,0.16
+Millet,Peaty,4.04,458.2,21.2,41.4,Biofertilizer,147.7,Flood,5.9,0.12
+Tea,Silty,6.64,1000.0,17.0,26.1,Potash,59.5,Drip,5.2,0.15
+Wheat,Black,6.71,568.3,25.0,76.8,Gypsum,23.2,Drip,6.5,0.04
+Rice,Red,6.5,1238.3,38.3,21.4,Gypsum,55.4,Well,8.9,0.11
+Wheat,Sandy,6.19,934.0,31.6,67.5,Compost,234.3,Flood,10.0,0.41
+Sugarcane,Red,6.58,573.4,37.0,23.4,Vermicompost,73.1,Sprinkler,9.0,1.41
+Corn,Alluvial,6.51,486.8,18.5,80.1,Phosphate Rock,135.0,Pivot,6.7,0.3
+Cotton,Sandy,5.86,1185.5,34.0,41.9,DAP,114.5,Sprinkler,2.1,0.36
+Wheat,Clay,7.46,1039.3,38.4,41.2,Gypsum,199.8,Sprinkler,7.7,0.38
+Corn,Saline,9.04,1455.3,24.8,29.2,Compost,174.5,Tube Well,7.3,0.64
+Mustard,Alluvial,7.15,468.9,27.6,41.9,Urea,118.3,Rain-fed,6.5,0.07
+Rice,Clay,7.12,501.9,25.1,38.8,Phosphate Rock,65.7,Sprinkler,7.8,0.12
+Rice,Black,7.41,681.3,33.8,82.8,Potash,214.6,Rain-fed,1.8,0.85
+Sugarcane,Red,6.93,689.7,23.5,24.4,Phosphate Rock,131.8,Flood,1.1,7.82
+Corn,Black,6.75,612.0,35.2,81.3,Ammonium Sulphate,89.6,Tank,8.6,0.18
+Wheat,Saline,9.29,1194.0,18.7,68.3,NPK,237.4,Well,6.8,0.81
+Millet,Clay,6.5,850.8,31.1,55.7,NPK,47.6,Canal,3.1,0.15
+Tea,Silty,7.2,1319.8,18.4,86.7,Compost,95.6,Sprinkler,6.6,0.22
+Rice,Red,6.63,1255.5,38.6,41.9,DAP,217.5,Tank,1.3,1.29
+Pulses,Laterite,5.91,1164.6,31.9,37.7,Phosphate Rock,220.8,Rain-fed,1.7,0.32
+Corn,Clay,6.08,1132.7,26.9,79.4,Vermicompost,108.2,Sprinkler,1.7,0.9
+Cotton,Peaty,5.17,913.6,19.7,70.4,Biofertilizer,137.6,Tank,6.0,0.25
+Tea,Loamy,6.69,1277.3,35.7,69.7,Urea,44.2,Pivot,8.4,0.07
+Cotton,Peaty,4.84,1106.1,24.1,81.5,Biofertilizer,186.8,Tube Well,1.1,0.56
+Cotton,Sandy,6.11,1352.3,16.2,87.3,Vermicompost,176.2,Drip,6.3,0.27
+Cotton,Silty,6.41,523.4,38.6,40.9,Phosphate Rock,198.4,Sprinkler,3.9,0.26
+Cotton,Silty,6.21,213.9,28.6,88.3,Biofertilizer,104.9,Sprinkler,3.6,0.06
+Soybean,Alluvial,6.69,876.7,26.0,81.6,Potash,136.3,Rain-fed,5.1,0.24
+Corn,Sandy,5.71,1477.6,21.2,25.1,Biofertilizer,172.5,Canal,6.0,0.71
+Millet,Peaty,4.33,748.8,34.6,33.7,NPK,208.7,Well,6.5,0.27
+Rice,Alluvial,6.84,795.4,21.4,72.6,Biofertilizer,138.0,Sprinkler,3.2,0.65
+Wheat,Loamy,6.89,1494.5,25.9,84.4,Compost,99.4,Drip,0.5,0.51
+Wheat,Sandy,5.81,744.3,20.5,20.0,Ammonium Sulphate,230.5,Pivot,8.4,0.35
+Soybean,Sandy,6.61,418.2,18.0,24.7,Phosphate Rock,186.5,Canal,9.3,0.06
+Rice,Peaty,4.36,354.9,27.8,44.4,Ammonium Sulphate,106.2,Tank,6.2,0.17
+Corn,Loamy,7.08,343.8,15.9,89.6,DAP,73.5,Pivot,0.5,0.16
+Rice,Peaty,3.88,250.6,24.8,76.2,Compost,98.5,Flood,4.4,0.12
+Soybean,Laterite,5.85,861.6,36.5,80.6,Phosphate Rock,22.3,Tank,7.8,0.02
+Rice,Loamy,6.69,1485.5,27.1,89.1,Phosphate Rock,193.6,Furrow,2.5,1.13
+Wheat,Clay,6.81,1489.8,36.4,26.8,DAP,182.5,Canal,3.5,0.5
+Rice,Silty,6.01,724.5,20.9,77.3,Biofertilizer,97.6,Tank,8.3,0.22
+Wheat,Loamy,6.0,600.2,21.0,36.3,NPK,35.7,Sprinkler,1.9,0.11
+Wheat,Red,6.33,578.8,25.4,46.4,Urea,221.5,Flood,9.1,0.31
+Mustard,Laterite,5.49,629.2,17.7,86.7,Ammonium Sulphate,33.9,Tube Well,3.0,0.03
+Sugarcane,Red,5.95,616.5,19.1,74.8,Potash,48.2,Flood,6.3,1.9
+Sugarcane,Black,6.62,291.7,37.7,33.3,Urea,208.9,Rain-fed,5.4,3.71
+Pulses,Loamy,6.12,1442.1,21.2,80.2,Ammonium Sulphate,58.8,Sprinkler,8.5,0.04
+Sugarcane,Saline,8.02,865.3,34.2,85.4,DAP,229.1,Well,8.2,8.78
+Mustard,Peaty,5.28,459.0,22.1,40.2,Potash,106.7,Drip,3.9,0.08
+Mustard,Saline,8.82,407.8,32.3,31.7,NPK,91.4,Rain-fed,5.0,0.04
+Corn,Loamy,7.19,1161.3,31.1,30.9,DAP,145.8,Tank,0.9,1.02
+Rice,Clay,6.57,737.6,16.0,39.2,Ammonium Sulphate,239.8,Drip,9.5,0.39
+Wheat,Alluvial,6.7,256.0,19.5,47.5,Compost,238.0,Drip,1.4,0.38
+Mustard,Laterite,6.03,341.3,39.5,46.7,Phosphate Rock,198.3,Flood,3.4,0.09
+Corn,Alluvial,7.26,449.6,18.7,85.7,Ammonium Sulphate,231.1,Canal,8.9,0.31
+Cotton,Laterite,5.75,1250.7,16.7,43.4,Compost,92.2,Canal,6.4,0.16
+Millet,Loamy,6.53,393.1,29.9,77.0,DAP,107.9,Tank,1.3,0.16
+Millet,Black,6.7,508.7,22.5,65.0,Ammonium Sulphate,158.2,Drip,7.0,0.17
+Corn,Clay,6.54,1271.2,20.1,52.8,Ammonium Sulphate,204.2,Drip,1.8,1.78
+Pulses,Black,6.61,1348.8,23.6,67.9,Gypsum,25.8,Pivot,6.9,0.03
+Sugarcane,Laterite,5.13,272.5,30.2,36.9,DAP,109.0,Tube Well,0.8,3.12
+Mustard,Alluvial,6.29,587.4,17.2,83.8,Potash,21.4,Furrow,4.8,0.02
+Sugarcane,Saline,8.18,600.0,38.2,31.3,Vermicompost,242.1,Tank,2.1,10.51
+Cotton,Silty,7.11,910.7,37.1,58.8,Potash,142.9,Tank,2.0,0.47
+Mustard,Clay,6.25,1391.4,23.2,46.0,Ammonium Sulphate,194.8,Furrow,3.4,0.38
+Corn,Alluvial,7.9,1159.3,29.9,81.7,Phosphate Rock,31.4,Drip,2.6,0.21
+Cotton,Peaty,4.43,495.1,33.6,84.3,Potash,117.5,Drip,3.4,0.14
+Rice,Clay,7.44,778.3,27.2,44.6,Ammonium Sulphate,229.2,Furrow,5.7,0.89
+Pulses,Silty,7.14,1255.3,23.5,50.4,Urea,215.1,Flood,3.6,0.32
+Soybean,Sandy,6.69,1423.3,30.6,71.9,Potash,205.2,Well,8.5,0.3
+Rice,Saline,8.59,266.6,25.0,67.2,DAP,123.6,Tube Well,7.5,0.13
+Corn,Sandy,6.04,1025.2,19.7,72.5,DAP,145.5,Tank,2.0,1.14
+Tea,Alluvial,6.58,1173.2,27.1,35.1,Phosphate Rock,242.5,Flood,7.2,0.49
+Cotton,Loamy,7.44,755.2,26.9,82.9,Vermicompost,140.8,Rain-fed,7.1,0.2
+Pulses,Laterite,5.0,780.7,18.1,34.4,Potash,20.2,Well,0.4,0.02
+Sugarcane,Clay,7.47,515.1,31.6,78.7,DAP,146.7,Furrow,1.5,7.9
+Corn,Saline,9.09,980.3,33.3,73.9,DAP,244.3,Flood,5.7,1.15
+Millet,Sandy,6.01,1043.0,16.7,82.8,DAP,47.5,Tube Well,3.3,0.1
+Millet,Clay,7.22,976.5,24.8,53.1,Gypsum,216.5,Pivot,3.4,0.67
+Mustard,Loamy,7.3,314.6,34.4,79.3,DAP,61.8,Sprinkler,4.3,0.02
+Corn,Loamy,6.25,1118.6,28.4,64.5,Biofertilizer,65.2,Drip,2.1,0.61
+Cotton,Laterite,4.58,618.7,29.0,80.1,NPK,173.4,Sprinkler,4.4,0.27
+Cotton,Laterite,6.41,1135.0,38.3,56.9,Phosphate Rock,79.5,Tube Well,0.5,0.31
+Wheat,Loamy,7.09,357.7,22.6,57.3,Vermicompost,149.8,Flood,6.0,0.23
+Wheat,Sandy,5.75,693.7,30.4,87.9,Gypsum,187.4,Tube Well,9.2,0.22
+Soybean,Clay,7.14,969.2,19.8,66.7,DAP,163.4,Well,6.0,0.29
+Rice,Red,6.23,887.3,23.4,56.4,DAP,65.4,Drip,8.1,0.23
+Wheat,Clay,6.28,310.5,25.9,66.1,NPK,120.7,Furrow,2.8,0.2
+Tea,Loamy,6.84,651.1,38.3,84.6,DAP,135.5,Drip,3.3,0.2
+Rice,Clay,7.11,247.7,26.9,43.5,Gypsum,231.7,Flood,0.1,0.46
+Rice,Laterite,5.61,1162.9,27.1,26.0,DAP,243.7,Drip,5.2,1.0
+Mustard,Alluvial,7.23,507.6,27.1,50.0,NPK,37.2,Tank,1.1,0.04
+Pulses,Sandy,6.76,511.8,19.9,55.3,Gypsum,196.8,Drip,0.6,0.19
+Pulses,Sandy,6.37,355.0,15.9,23.7,NPK,211.9,Rain-fed,1.2,0.08
+Cotton,Red,5.57,769.3,36.1,38.4,Vermicompost,117.0,Pivot,0.4,0.29
+Mustard,Red,6.17,950.9,29.3,43.3,Urea,92.6,Tank,1.1,0.17
+Tea,Saline,8.55,329.3,34.2,87.6,Compost,243.1,Pivot,8.7,0.09
+Mustard,Sandy,6.4,1111.1,22.1,64.2,Ammonium Sulphate,124.8,Well,4.8,0.25
+Wheat,Black,7.26,566.5,23.0,84.7,Vermicompost,32.9,Canal,4.9,0.07
+Corn,Sandy,6.87,993.5,28.7,37.5,Compost,99.0,Tube Well,8.5,0.37
+Cotton,Peaty,4.62,869.2,17.5,21.1,Urea,241.6,Canal,3.8,0.33
+Millet,Saline,8.9,303.6,32.1,85.3,Ammonium Sulphate,152.4,Rain-fed,1.3,0.13
+Pulses,Loamy,6.87,1196.3,25.2,81.6,NPK,169.2,Drip,9.0,0.12
+Millet,Saline,8.94,370.7,22.7,34.1,Compost,229.0,Drip,7.6,0.12
+Sugarcane,Alluvial,7.35,591.3,19.6,73.0,Gypsum,129.1,Tube Well,2.3,7.25
+Millet,Saline,8.92,252.4,23.2,52.8,Compost,54.0,Flood,9.8,0.02
+Rice,Clay,6.31,369.5,20.1,73.8,Compost,117.9,Pivot,5.7,0.2
+Soybean,Alluvial,6.04,244.8,26.1,77.2,Compost,223.6,Tank,0.9,0.16
+Pulses,Laterite,5.58,1387.2,24.7,78.1,NPK,50.8,Flood,9.4,0.03
+Cotton,Saline,9.13,1423.7,31.9,45.4,Potash,235.8,Rain-fed,2.8,0.69
+Tea,Alluvial,6.66,1111.1,34.1,85.1,Potash,67.1,Tank,8.0,0.1
+Tea,Red,6.61,282.9,24.7,39.8,Biofertilizer,90.0,Furrow,9.8,0.04
+Mustard,Peaty,4.79,1133.0,39.4,46.4,Vermicompost,204.4,Flood,4.3,0.23
+Mustard,Alluvial,7.74,434.9,38.7,35.3,DAP,95.0,Drip,7.6,0.03
+Soybean,Silty,6.59,990.7,26.1,72.0,Urea,72.5,Rain-fed,0.6,0.24
+Tea,Clay,6.45,816.6,19.2,44.8,NPK,112.0,Rain-fed,0.6,0.44
+Corn,Laterite,5.67,1349.6,18.8,61.8,Urea,172.9,Drip,4.2,1.22
+Corn,Saline,9.05,734.0,27.6,20.5,NPK,179.1,Sprinkler,6.6,0.46
+Soybean,Laterite,4.58,678.7,39.5,49.5,DAP,135.4,Rain-fed,9.1,0.09
+Sugarcane,Laterite,5.93,956.7,34.9,80.5,NPK,125.1,Flood,4.8,8.77
+Soybean,Saline,8.58,1456.7,32.4,25.8,Potash,218.5,Furrow,4.8,0.32
+Tea,Red,5.6,914.6,25.4,81.4,Phosphate Rock,66.9,Pivot,8.3,0.11
+Sugarcane,Red,6.34,271.0,39.3,55.9,NPK,86.9,Drip,4.7,1.93
+Tea,Sandy,6.79,596.4,19.8,29.0,Biofertilizer,88.5,Drip,7.8,0.1
+Corn,Saline,8.71,495.7,19.2,43.3,Potash,236.2,Tank,3.4,0.7
+Cotton,Saline,9.48,830.8,19.5,82.4,DAP,125.9,Well,7.1,0.15
+Millet,Laterite,6.47,265.2,17.4,70.4,NPK,84.8,Sprinkler,1.8,0.07
+Millet,Silty,6.06,228.4,34.4,29.4,Urea,127.6,Pivot,6.1,0.05
+Cotton,Clay,6.64,235.2,34.6,20.7,DAP,195.2,Rain-fed,8.9,0.05
+Sugarcane,Black,6.93,896.2,26.9,47.2,Urea,224.1,Drip,8.9,11.03
+Pulses,Silty,6.5,999.6,38.2,87.3,Phosphate Rock,137.1,Flood,4.5,0.13
+Pulses,Silty,6.42,1446.5,18.6,60.6,Phosphate Rock,85.0,Rain-fed,2.8,0.14
+Soybean,Sandy,6.11,1498.4,16.4,60.5,DAP,39.0,Well,1.5,0.11
+Tea,Clay,6.66,863.6,21.5,42.2,NPK,40.0,Well,3.0,0.13
+Rice,Alluvial,7.93,1428.1,23.4,60.0,Vermicompost,229.2,Drip,0.1,1.94
+Millet,Loamy,7.22,1432.9,17.3,31.3,DAP,241.0,Sprinkler,5.4,0.4
+Millet,Red,5.52,534.9,26.2,68.5,Phosphate Rock,188.6,Flood,10.0,0.14
+Rice,Peaty,4.08,899.7,28.3,48.4,DAP,58.9,Rain-fed,9.8,0.14
+Tea,Saline,9.28,847.8,30.1,35.9,Gypsum,145.1,Drip,6.9,0.21
+Corn,Alluvial,7.03,1487.4,30.3,46.0,DAP,197.6,Rain-fed,1.7,1.63
+Cotton,Clay,6.58,651.0,25.8,74.7,Phosphate Rock,131.4,Tube Well,7.9,0.16
+Soybean,Loamy,6.86,644.7,35.2,36.7,Vermicompost,71.6,Pivot,5.0,0.08
+Cotton,Black,6.76,211.8,31.2,55.8,Urea,122.5,Canal,9.7,0.04
+Tea,Peaty,4.64,1322.5,18.5,59.8,Gypsum,219.6,Flood,5.8,0.72
+Wheat,Laterite,5.94,683.7,17.3,52.1,Urea,110.7,Canal,8.7,0.22
+Rice,Loamy,6.37,1456.8,39.0,37.3,Biofertilizer,100.1,Well,9.0,0.24
+Cotton,Black,7.47,776.5,23.0,56.8,Urea,178.2,Furrow,2.7,0.45
+Corn,Loamy,7.1,267.2,16.2,47.0,DAP,101.3,Well,3.2,0.18
+Rice,Loamy,6.74,617.0,19.8,41.7,Phosphate Rock,244.2,Well,4.1,0.75
+Mustard,Loamy,6.67,949.5,39.6,36.9,DAP,176.7,Tube Well,7.2,0.13
+Pulses,Red,6.41,315.2,31.9,24.5,Potash,157.1,Canal,7.4,0.04
+Millet,Red,5.82,1294.1,15.8,79.1,Gypsum,125.9,Drip,2.2,0.3
+Sugarcane,Silty,6.2,1439.3,16.8,33.9,Gypsum,100.0,Pivot,6.2,5.36
+Cotton,Loamy,6.82,363.3,22.2,36.7,Biofertilizer,69.1,Drip,4.1,0.06
+Corn,Black,7.2,482.7,24.2,47.4,DAP,244.6,Rain-fed,9.5,0.43
+Soybean,Sandy,6.7,514.2,16.7,42.2,Biofertilizer,81.4,Furrow,5.1,0.07
+Soybean,Alluvial,7.56,1315.8,36.1,45.2,Phosphate Rock,178.1,Tube Well,3.1,0.39
+Pulses,Peaty,3.62,1112.0,15.2,48.6,Gypsum,95.8,Tank,6.9,0.07
+Cotton,Silty,7.15,595.3,35.3,40.6,Vermicompost,122.7,Sprinkler,7.3,0.13
+Pulses,Alluvial,7.39,1483.6,20.6,66.4,Ammonium Sulphate,160.2,Tank,9.2,0.12
+Soybean,Saline,8.23,1177.3,29.2,39.2,Biofertilizer,129.1,Flood,3.3,0.29
+Rice,Silty,6.87,1355.7,29.2,64.2,NPK,139.3,Flood,0.5,1.25
+Cotton,Clay,6.35,839.6,22.8,32.7,NPK,136.0,Drip,3.2,0.28
+Pulses,Black,6.76,803.2,18.3,84.9,Phosphate Rock,219.6,Furrow,7.1,0.14
+Corn,Saline,8.16,1208.6,35.2,73.7,Vermicompost,46.2,Rain-fed,6.4,0.21
+Pulses,Peaty,5.17,950.6,31.2,52.1,Potash,141.6,Pivot,0.3,0.25
+Soybean,Silty,6.96,305.9,25.9,40.5,Urea,145.4,Tank,1.3,0.12
+Tea,Peaty,4.88,1233.5,19.1,27.3,Phosphate Rock,53.5,Sprinkler,8.8,0.08
+Pulses,Red,6.29,807.4,17.7,65.5,NPK,219.6,Tank,8.3,0.15
+Tea,Saline,8.94,297.9,17.8,23.5,DAP,79.2,Sprinkler,1.4,0.07
+Tea,Black,6.76,700.6,38.6,62.7,Vermicompost,212.0,Tube Well,7.1,0.29
+Mustard,Saline,8.17,1156.7,21.9,64.7,Biofertilizer,98.4,Well,10.0,0.09
+Wheat,Red,5.9,562.9,38.3,21.7,Vermicompost,180.2,Canal,7.3,0.16
+Corn,Saline,9.25,1466.8,39.4,24.6,Biofertilizer,209.0,Canal,6.5,0.59
+Wheat,Silty,6.97,366.9,31.3,88.8,Vermicompost,229.7,Rain-fed,4.4,0.26
+Wheat,Laterite,4.58,671.0,35.7,69.1,Vermicompost,125.6,Pivot,0.6,0.37
+Sugarcane,Silty,6.64,809.7,38.2,64.9,DAP,91.7,Furrow,5.3,5.84
+Corn,Loamy,6.1,1464.3,24.0,53.5,Gypsum,101.7,Rain-fed,6.8,0.59
+Sugarcane,Sandy,6.49,1129.9,21.7,42.1,Biofertilizer,48.8,Sprinkler,6.6,3.17
+Cotton,Silty,6.06,977.0,36.7,82.4,Compost,123.3,Canal,4.6,0.28
+Soybean,Red,5.62,1072.0,35.5,37.1,DAP,116.9,Pivot,8.4,0.13
+Soybean,Sandy,6.82,516.1,28.8,33.5,NPK,43.4,Tube Well,9.1,0.03
+Tea,Alluvial,7.64,1188.0,16.2,79.1,NPK,120.8,Furrow,3.4,0.4
+Sugarcane,Laterite,5.59,318.8,33.9,60.8,Gypsum,62.9,Tube Well,1.9,2.37
+Pulses,Black,6.68,274.1,29.7,78.8,Urea,24.0,Furrow,0.5,0.01
+Millet,Silty,6.86,1265.3,23.2,44.5,Biofertilizer,157.2,Well,2.7,0.47
+Corn,Silty,6.04,1155.8,30.6,60.7,Biofertilizer,190.6,Tube Well,6.8,1.11
+Millet,Laterite,4.91,658.2,18.2,29.1,NPK,175.5,Pivot,8.6,0.12
+Rice,Loamy,7.44,1016.9,19.6,27.4,Urea,207.0,Canal,5.8,0.69
+Wheat,Red,6.43,1215.9,32.6,78.4,Biofertilizer,32.9,Furrow,7.5,0.08
+Cotton,Clay,7.28,572.0,31.0,42.0,Compost,240.3,Pivot,0.3,0.53
+Pulses,Peaty,4.66,416.5,32.8,32.3,Urea,74.1,Drip,4.9,0.03
+Mustard,Red,6.87,475.2,18.6,73.1,NPK,135.1,Tank,9.1,0.06
+Wheat,Clay,6.22,1039.7,20.8,31.0,Vermicompost,177.2,Tank,5.9,0.6
+Sugarcane,Loamy,7.13,602.3,26.2,48.4,Phosphate Rock,246.3,Canal,2.9,15.99
+Millet,Silty,6.44,660.9,29.1,37.7,Vermicompost,230.5,Furrow,2.7,0.48
+Mustard,Loamy,7.34,334.5,31.4,83.5,Ammonium Sulphate,58.8,Tank,9.7,0.01
+Pulses,Saline,8.68,1429.4,31.9,41.1,DAP,63.3,Drip,3.0,0.08
+Soybean,Laterite,4.69,387.0,17.6,49.6,Ammonium Sulphate,203.0,Tank,1.4,0.19
+Tea,Loamy,6.2,1036.5,19.9,26.8,Vermicompost,58.4,Sprinkler,9.2,0.09
+Millet,Loamy,7.23,660.3,31.4,57.6,Vermicompost,175.7,Pivot,6.8,0.29
+Cotton,Red,6.44,545.9,16.0,51.9,Ammonium Sulphate,224.9,Furrow,5.7,0.25
+Corn,Alluvial,7.66,1489.1,19.1,68.4,Gypsum,175.1,Pivot,9.8,0.55
+Sugarcane,Sandy,6.98,1092.7,21.1,75.9,Phosphate Rock,44.6,Canal,7.8,2.45
+Wheat,Saline,9.37,697.7,30.8,50.1,Biofertilizer,120.7,Furrow,3.1,0.33
+Millet,Clay,7.14,1417.0,38.5,32.2,Ammonium Sulphate,221.2,Well,7.4,0.33
+Millet,Peaty,4.01,287.5,21.7,83.9,Vermicompost,165.6,Flood,7.2,0.07
+Soybean,Red,5.89,1135.2,15.7,46.3,Vermicompost,164.2,Sprinkler,1.5,0.38
+Mustard,Red,6.73,505.5,31.3,48.4,Vermicompost,157.1,Tube Well,1.1,0.16
+Millet,Clay,6.03,1382.4,21.7,77.4,Vermicompost,249.9,Canal,2.1,0.73
+Millet,Laterite,5.03,1061.7,39.1,84.1,Vermicompost,135.7,Tank,8.0,0.18
+Sugarcane,Silty,6.2,1470.7,39.1,31.5,DAP,88.9,Well,1.0,7.36
+Wheat,Saline,8.41,1260.7,24.5,26.2,Biofertilizer,98.7,Tank,9.8,0.15
+Rice,Silty,6.94,741.0,19.2,89.0,Compost,208.8,Tube Well,2.8,0.73
+Rice,Sandy,5.61,273.6,18.0,60.7,Ammonium Sulphate,233.6,Pivot,5.0,0.33
+Pulses,Alluvial,7.69,779.7,32.7,71.2,NPK,60.0,Flood,3.6,0.06
+Cotton,Laterite,5.77,291.9,24.0,57.4,Phosphate Rock,249.1,Tank,4.7,0.21
+Mustard,Red,6.72,761.7,34.9,61.7,Potash,223.9,Flood,4.1,0.27
+Rice,Silty,6.91,1019.0,25.4,30.1,Potash,41.5,Flood,0.2,0.27
+Millet,Alluvial,7.75,507.4,20.3,71.5,Urea,93.6,Well,5.1,0.11
+Sugarcane,Clay,6.24,1447.7,36.3,80.5,NPK,113.6,Tank,7.6,5.94
+Corn,Silty,6.22,211.2,15.5,61.1,DAP,124.7,Flood,5.2,0.16
+Tea,Sandy,5.51,749.5,33.0,51.0,Phosphate Rock,188.4,Canal,2.3,0.46
+Pulses,Silty,7.22,965.0,20.3,36.6,Phosphate Rock,164.4,Drip,8.3,0.11
+Wheat,Peaty,4.33,535.8,36.7,66.8,Compost,123.1,Rain-fed,4.9,0.2
+Wheat,Laterite,4.91,1014.8,24.0,89.7,Ammonium Sulphate,130.4,Furrow,4.9,0.42
+Wheat,Alluvial,7.13,1391.8,35.0,51.6,Compost,185.3,Furrow,5.9,0.57
+Millet,Loamy,6.74,450.0,26.6,37.2,NPK,230.4,Sprinkler,3.4,0.29
+Pulses,Peaty,5.4,893.0,30.8,58.0,Biofertilizer,49.8,Pivot,3.8,0.07
+Corn,Black,6.6,1009.8,26.2,74.5,Urea,70.7,Pivot,1.6,0.65
+Sugarcane,Silty,6.61,1404.6,32.8,49.3,Ammonium Sulphate,139.0,Tank,0.8,17.1
+Soybean,Laterite,6.47,1066.3,22.1,61.0,Phosphate Rock,45.2,Flood,9.7,0.06
+Millet,Silty,6.26,1042.4,21.1,70.2,Potash,198.7,Furrow,6.7,0.41
+Corn,Sandy,6.42,1360.2,17.0,43.2,Urea,77.1,Furrow,9.9,0.22
+Cotton,Red,6.08,1152.4,32.1,34.8,Compost,75.0,Drip,2.8,0.22
+Tea,Peaty,4.32,504.6,15.5,81.6,NPK,242.1,Sprinkler,3.4,0.36
+Soybean,Saline,8.51,209.2,32.0,77.8,Urea,53.7,Tank,1.6,0.03
+Rice,Sandy,6.69,1001.2,16.1,63.6,Gypsum,91.1,Canal,3.7,0.51
+Rice,Peaty,5.04,1254.2,25.0,86.3,Vermicompost,113.5,Well,7.7,0.36
+Corn,Clay,6.73,1366.8,37.7,26.1,Urea,235.4,Pivot,8.3,0.64
+Pulses,Black,7.29,461.2,35.1,79.5,Ammonium Sulphate,86.5,Pivot,9.5,0.02
+Tea,Saline,8.07,394.9,28.4,60.3,NPK,168.4,Canal,0.2,0.3
+Rice,Peaty,5.42,258.0,18.6,21.0,Biofertilizer,150.4,Sprinkler,9.3,0.07
+Sugarcane,Black,7.17,1269.5,15.3,57.9,DAP,125.7,Well,5.0,9.58
+Cotton,Saline,8.11,1089.8,27.6,73.6,Compost,131.6,Pivot,1.5,0.45

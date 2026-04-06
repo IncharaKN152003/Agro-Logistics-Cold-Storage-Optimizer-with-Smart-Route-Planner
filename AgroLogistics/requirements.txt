@@ -1,0 +1,13 @@
+Flask
+Flask-Login
+Flask-PyMongo
+pymongo
+python-dotenv
+bcrypt
+dnspython
+Werkzeug
+requests
+numpy
+scikit-learn
+joblib
+xgboost

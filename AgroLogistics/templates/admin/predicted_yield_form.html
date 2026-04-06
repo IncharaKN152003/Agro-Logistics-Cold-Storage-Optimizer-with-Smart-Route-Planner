@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Edit Predicted Yield - Admin{% endblock %}
+
+{% block content %}
+<div class="admin-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-sm animate-fadeInUp">
+                    <div class="card-header bg-white">
+                        <h5 class="mb-0">
+                            <i class="las la-edit"></i> Edit Predicted Yield
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <form method="POST">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="crop_type" class="form-label">Crop Type</label>
+                                    <input type="text" class="form-control" id="crop_type" 
+                                           value="{{ predicted_yield.inputs.crop_type or predicted_yield.inputs['crop_type'] }}" readonly>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="predicted_yield" class="form-label">Predicted Yield (ton/acre)</label>
+                                    <input type="number" step="0.001" class="form-control" id="predicted_yield" 
+                                           name="predicted_yield_ton_per_acre" 
+                                           value="{{ '%.3f'|format(predicted_yield.predicted_yield_ton_per_acre) }}" required>
+                                </div>
+                            </div>
+                            
+                            <div class="row mb-3">
+                                <div class="col-12">
+                                    <h6>Input Parameters</h6>
+                                    <div class="row">
+                                        {% for key, value in predicted_yield.inputs.items() %}
+                                        <div class="col-md-4 mb-2">
+                                            <small class="text-muted">{{ key|replace('_', ' ')|title }}:</small>
+                                            <div><strong>{{ value }}</strong></div>
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between">
+                                <a href="{{ url_for('admin.predicted_yields') }}" class="btn btn-outline-secondary">
+                                    <i class="las la-arrow-left"></i> Back to List
+                                </a>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="las la-save"></i> Update Yield
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

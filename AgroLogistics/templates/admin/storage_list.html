@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Manage Storages - Admin{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Storage Units</h2>
+        <a class="btn btn-primary" href="{{ url_for('admin.add_storage') }}">Add Storage</a>
+    </div>
+
+    <div class="row">
+        {% for s in storages %}
+        <div class="col-md-6 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5>{{ s.name }}</h5>
+                    <p class="mb-1"><strong>Type:</strong> {{ s.storage_type }}</p>
+                    <p class="mb-1"><strong>Capacity:</strong> {{ s.capacity }} tons</p>
+                    <p class="mb-1"><strong>Fare/day:</strong> ₹{{ s.fare_per_day }}</p>
+                    <p class="mb-1"><strong>Phone:</strong> {{ s.phone }}</p>
+                    {% if s.location %}
+                    <p class="mb-1"><strong>Location:</strong> {{ s.location.lat }}, {{ s.location.lng }}</p>
+                    {% endif %}
+                    <div class="mt-3">
+                        <a href="{{ url_for('admin.edit_storage', storage_id=s._id) }}" class="btn btn-sm btn-outline-primary">Edit</a>
+                        <a href="{{ url_for('admin.storage_invoices', storage_id=s._id) }}" class="btn btn-sm btn-outline-success">Invoices</a>
+                        <form action="{{ url_for('admin.delete_storage', storage_id=s._id) }}" method="POST" class="d-inline">
+                            <button class="btn btn-sm btn-outline-danger" type="submit">Delete</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% else %}
+        <p>No storage units found.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
